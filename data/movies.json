@@ -24,7 +24,9 @@
     "letterboxd_average_rating": 4.19,
     "cover_image": "../imgs/playtime/cover.jpg",
     "hero_image": "../imgs/playtime/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=PlayTime%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=PlayTime%20soundtrack",
+    "release_date": "1967-12-13",
+    "picker": "Brian"
   },
   {
     "title": "Hoop Dreams",
@@ -49,7 +51,9 @@
     "letterboxd_average_rating": 4.43,
     "cover_image": "../imgs/hoop-dreams/cover.jpg",
     "hero_image": "../imgs/hoop-dreams/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hoop%20Dreams%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hoop%20Dreams%20soundtrack",
+    "release_date": "1994-01-20",
+    "picker": "Nate"
   },
   {
     "title": "In the Mouth of Madness",
@@ -75,7 +79,9 @@
     "letterboxd_average_rating": 3.81,
     "cover_image": "../imgs/in-the-mouth-of-madness/cover.jpg",
     "hero_image": "../imgs/in-the-mouth-of-madness/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Mouth%20of%20Madness%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Mouth%20of%20Madness%20soundtrack",
+    "release_date": "1994-08-10",
+    "picker": "Zack"
   },
   {
     "title": "The Elephant Man",
@@ -100,7 +106,9 @@
     "letterboxd_average_rating": 4.32,
     "cover_image": "../imgs/the-elephant-man/cover.jpg",
     "hero_image": "../imgs/the-elephant-man/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Elephant%20Man%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Elephant%20Man%20soundtrack",
+    "release_date": "1980-10-02",
+    "picker": "Turner"
   },
   {
     "title": "Predator",
@@ -126,7 +134,9 @@
     "letterboxd_average_rating": 3.78,
     "cover_image": "../imgs/predator/cover.jpg",
     "hero_image": "../imgs/predator/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Predator%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Predator%20soundtrack",
+    "release_date": "1987-06-12",
+    "picker": "Jake"
   },
   {
     "title": "Cure",
@@ -151,7 +161,9 @@
     "letterboxd_average_rating": 4.28,
     "cover_image": "../imgs/cure/cover.jpg",
     "hero_image": "../imgs/cure/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cure%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cure%20soundtrack",
+    "release_date": "1997-11-06",
+    "picker": "Brian"
   },
   {
     "title": "Walker",
@@ -177,7 +189,9 @@
     "letterboxd_average_rating": 3.84,
     "cover_image": "../imgs/walker/cover.jpg",
     "hero_image": "../imgs/walker/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Walker%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Walker%20soundtrack",
+    "release_date": "1987-12-04",
+    "picker": "Nate"
   },
   {
     "title": "Possession",
@@ -204,7 +218,9 @@
     "letterboxd_average_rating": 4.02,
     "cover_image": "../imgs/possession/cover.jpg",
     "hero_image": "../imgs/possession/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Possession%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Possession%20soundtrack",
+    "release_date": "1981-05-25",
+    "picker": "Zack"
   },
   {
     "title": "The Castle of Cagliostro",
@@ -229,7 +245,9 @@
     "letterboxd_average_rating": 4.04,
     "cover_image": "../imgs/the-castle-of-cagliostro/cover.jpg",
     "hero_image": "../imgs/the-castle-of-cagliostro/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Castle%20of%20Cagliostro%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Castle%20of%20Cagliostro%20soundtrack",
+    "release_date": "1979-07-06",
+    "picker": "Turner"
   },
   {
     "title": "The Ministry of Ungentlemanly Warfare",
@@ -258,7 +276,9 @@
     "letterboxd_average_rating": 3.22,
     "cover_image": "../imgs/the-ministry-of-ungentlemanly-warfare/cover.jpg",
     "hero_image": "../imgs/the-ministry-of-ungentlemanly-warfare/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Ministry%20of%20Ungentlemanly%20Warfare%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Ministry%20of%20Ungentlemanly%20Warfare%20soundtrack",
+    "release_date": "2024-04-08",
+    "picker": "Jake"
   },
   {
     "title": "Fateful Findings",
@@ -281,7 +301,9 @@
     "letterboxd_average_rating": 2.54,
     "cover_image": "../imgs/fateful-findings/cover.jpg",
     "hero_image": "../imgs/fateful-findings/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fateful%20Findings%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fateful%20Findings%20soundtrack",
+    "release_date": "2012-12-08",
+    "picker": "Brian"
   },
   {
     "title": "Kes",
@@ -306,7 +328,9 @@
     "letterboxd_average_rating": 4.24,
     "cover_image": "../imgs/kes/cover.jpg",
     "hero_image": "../imgs/kes/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Kes%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Kes%20soundtrack",
+    "release_date": "1969-11-18",
+    "picker": "Nate"
   },
   {
     "title": "Lost in Starlight",
@@ -332,7 +356,9 @@
     "letterboxd_average_rating": 3.93,
     "cover_image": "../imgs/lost-in-starlight/cover.jpg",
     "hero_image": "../imgs/lost-in-starlight/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20in%20Starlight%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20in%20Starlight%20soundtrack",
+    "release_date": "2025-05-29",
+    "picker": "Zack"
   },
   {
     "title": "Miami Connection",
@@ -358,7 +384,9 @@
     "letterboxd_average_rating": 3.19,
     "cover_image": "../imgs/miami-connection/cover.jpg",
     "hero_image": "../imgs/miami-connection/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Miami%20Connection%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Miami%20Connection%20soundtrack",
+    "release_date": "1987-08-18",
+    "picker": "Turner"
   },
   {
     "title": "Tropic Thunder",
@@ -384,7 +412,9 @@
     "letterboxd_average_rating": 3.65,
     "cover_image": "../imgs/tropic-thunder/cover.jpg",
     "hero_image": "../imgs/tropic-thunder/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tropic%20Thunder%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tropic%20Thunder%20soundtrack",
+    "release_date": "2008-08-09",
+    "picker": "Jake"
   },
   {
     "title": "Ikiru",
@@ -409,7 +439,9 @@
     "letterboxd_average_rating": 4.52,
     "cover_image": "../imgs/ikiru/cover.jpg",
     "hero_image": "../imgs/ikiru/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ikiru%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ikiru%20soundtrack",
+    "release_date": "1952-10-09",
+    "picker": "Brian"
   },
   {
     "title": "Ghost Dog: The Way of the Samurai",
@@ -435,7 +467,9 @@
     "letterboxd_average_rating": 4.07,
     "cover_image": "../imgs/ghost-dog-the-way-of-the-samurai/cover.jpg",
     "hero_image": "../imgs/ghost-dog-the-way-of-the-samurai/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ghost%20Dog%3A%20The%20Way%20of%20the%20Samurai%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ghost%20Dog%3A%20The%20Way%20of%20the%20Samurai%20soundtrack",
+    "release_date": "1999-05-19",
+    "picker": "Nate"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -460,7 +494,9 @@
     "letterboxd_average_rating": 4.05,
     "cover_image": "../imgs/the-muppet-christmas-carol/cover.jpg",
     "hero_image": "../imgs/the-muppet-christmas-carol/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Muppet%20Christmas%20Carol%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Muppet%20Christmas%20Carol%20soundtrack",
+    "release_date": "1992-12-11",
+    "picker": "Zack"
   },
   {
     "title": "Adaptation.",
@@ -486,7 +522,9 @@
     "letterboxd_average_rating": 4.1,
     "cover_image": "../imgs/adaptation/cover.jpg",
     "hero_image": "../imgs/adaptation/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Adaptation.%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Adaptation.%20soundtrack",
+    "release_date": "2002-12-03",
+    "picker": "Turner"
   },
   {
     "title": "Harakiri",
@@ -511,7 +549,9 @@
     "letterboxd_average_rating": 4.68,
     "cover_image": "../imgs/harakiri/cover.jpg",
     "hero_image": "../imgs/harakiri/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Harakiri%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Harakiri%20soundtrack",
+    "release_date": "1962-09-16",
+    "picker": "Brian"
   },
   {
     "title": "Hard Boiled",
@@ -539,7 +579,9 @@
     "letterboxd_average_rating": 4.2,
     "cover_image": "../imgs/hard-boiled/cover.jpg",
     "hero_image": "../imgs/hard-boiled/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hard%20Boiled%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hard%20Boiled%20soundtrack",
+    "release_date": "1992-04-16",
+    "picker": "Nate"
   },
   {
     "title": "Bring Her Back",
@@ -565,7 +607,9 @@
     "letterboxd_average_rating": 3.68,
     "cover_image": "../imgs/bring-her-back/cover.jpg",
     "hero_image": "../imgs/bring-her-back/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Bring%20Her%20Back%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Bring%20Her%20Back%20soundtrack",
+    "release_date": "2025-05-15",
+    "picker": "Zack"
   },
   {
     "title": "Cinema Paradiso",
@@ -590,7 +634,9 @@
     "letterboxd_average_rating": 4.52,
     "cover_image": "../imgs/cinema-paradiso/cover.jpg",
     "hero_image": "../imgs/cinema-paradiso/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cinema%20Paradiso%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cinema%20Paradiso%20soundtrack",
+    "release_date": "1988-09-29",
+    "picker": "Turner"
   },
   {
     "title": "Misery",
@@ -615,7 +661,9 @@
     "letterboxd_average_rating": 4,
     "cover_image": "../imgs/misery/cover.jpg",
     "hero_image": "../imgs/misery/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Misery%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Misery%20soundtrack",
+    "release_date": "1990-11-29",
+    "picker": "Jake"
   },
   {
     "title": "Hero",
@@ -640,7 +688,9 @@
     "letterboxd_average_rating": 4.01,
     "cover_image": "../imgs/hero/cover.jpg",
     "hero_image": "../imgs/hero/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hero%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hero%20soundtrack",
+    "release_date": "2002-12-19",
+    "picker": "Alec"
   },
   {
     "title": "Battlefield Earth",
@@ -666,7 +716,9 @@
     "letterboxd_average_rating": 1.26,
     "cover_image": "../imgs/battlefield-earth/cover.jpg",
     "hero_image": "../imgs/battlefield-earth/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Battlefield%20Earth%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Battlefield%20Earth%20soundtrack",
+    "release_date": "2000-05-10",
+    "picker": "Brian"
   },
   {
     "title": "Nashville",
@@ -699,7 +751,9 @@
     "letterboxd_average_rating": 4.15,
     "cover_image": "../imgs/nashville/cover.jpg",
     "hero_image": "../imgs/nashville/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Nashville%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Nashville%20soundtrack",
+    "release_date": "1975-06-11",
+    "picker": "Nate"
   },
   {
     "title": "Willow",
@@ -724,7 +778,9 @@
     "letterboxd_average_rating": 3.46,
     "cover_image": "../imgs/willow/cover.jpg",
     "hero_image": "../imgs/willow/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Willow%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Willow%20soundtrack",
+    "release_date": "1988-05-20",
+    "picker": "Zack"
   },
   {
     "title": "The Act of Killing",
@@ -747,7 +803,9 @@
     "letterboxd_average_rating": 4.43,
     "cover_image": "../imgs/the-act-of-killing/cover.jpg",
     "hero_image": "../imgs/the-act-of-killing/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Act%20of%20Killing%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Act%20of%20Killing%20soundtrack",
+    "release_date": "2012-08-31",
+    "picker": "Turner"
   },
   {
     "title": "Total Recall",
@@ -772,7 +830,9 @@
     "letterboxd_average_rating": 3.82,
     "cover_image": "../imgs/total-recall/cover.jpg",
     "hero_image": "../imgs/total-recall/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Total%20Recall%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Total%20Recall%20soundtrack",
+    "release_date": "1990-05-31",
+    "picker": "Jake"
   },
   {
     "title": "Still Life",
@@ -797,7 +857,9 @@
     "letterboxd_average_rating": 3.97,
     "cover_image": "../imgs/still-life/cover.jpg",
     "hero_image": "../imgs/still-life/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Still%20Life%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Still%20Life%20soundtrack",
+    "release_date": "2006-09-06",
+    "picker": "Brian"
   },
   {
     "title": "Barry Lyndon",
@@ -824,7 +886,9 @@
     "letterboxd_average_rating": 4.42,
     "cover_image": "../imgs/barry-lyndon/cover.jpg",
     "hero_image": "../imgs/barry-lyndon/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barry%20Lyndon%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barry%20Lyndon%20soundtrack",
+    "release_date": "1975-12-11",
+    "picker": "Nate"
   },
   {
     "title": "Twister",
@@ -849,7 +913,9 @@
     "letterboxd_average_rating": 3.33,
     "cover_image": "../imgs/twister/cover.jpg",
     "hero_image": "../imgs/twister/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Twister%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Twister%20soundtrack",
+    "release_date": "1996-05-08",
+    "picker": "Zack"
   },
   {
     "title": "One Cut of the Dead",
@@ -876,7 +942,9 @@
     "letterboxd_average_rating": 4.05,
     "cover_image": "../imgs/one-cut-of-the-dead/cover.jpg",
     "hero_image": "../imgs/one-cut-of-the-dead/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=One%20Cut%20of%20the%20Dead%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=One%20Cut%20of%20the%20Dead%20soundtrack",
+    "release_date": "2017-11-04",
+    "picker": "Turner"
   },
   {
     "title": "A Scanner Darkly",
@@ -901,7 +969,9 @@
     "letterboxd_average_rating": 3.6,
     "cover_image": "../imgs/a-scanner-darkly/cover.jpg",
     "hero_image": "../imgs/a-scanner-darkly/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=A%20Scanner%20Darkly%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=A%20Scanner%20Darkly%20soundtrack",
+    "release_date": "2006-05-25",
+    "picker": "Jake"
   },
   {
     "title": "Once Upon a Time in the West",
@@ -926,7 +996,9 @@
     "letterboxd_average_rating": 4.39,
     "cover_image": "../imgs/once-upon-a-time-in-the-west/cover.jpg",
     "hero_image": "../imgs/once-upon-a-time-in-the-west/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Once%20Upon%20a%20Time%20in%20the%20West%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Once%20Upon%20a%20Time%20in%20the%20West%20soundtrack",
+    "release_date": "1968-12-20",
+    "picker": "Brian"
   },
   {
     "title": "Portrait of a Lady on Fire",
@@ -953,7 +1025,9 @@
     "letterboxd_average_rating": 4.43,
     "cover_image": "../imgs/portrait-of-a-lady-on-fire/cover.jpg",
     "hero_image": "../imgs/portrait-of-a-lady-on-fire/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Portrait%20of%20a%20Lady%20on%20Fire%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Portrait%20of%20a%20Lady%20on%20Fire%20soundtrack",
+    "release_date": "2019-05-19",
+    "picker": "Nate"
   },
   {
     "title": "Tremors",
@@ -978,7 +1052,9 @@
     "letterboxd_average_rating": 3.53,
     "cover_image": "../imgs/tremors/cover.jpg",
     "hero_image": "../imgs/tremors/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tremors%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tremors%20soundtrack",
+    "release_date": "1990-01-19",
+    "picker": "Zack"
   },
   {
     "title": "Climax",
@@ -1004,7 +1080,9 @@
     "letterboxd_average_rating": 3.76,
     "cover_image": "../imgs/climax/cover.jpg",
     "hero_image": "../imgs/climax/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Climax%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Climax%20soundtrack",
+    "release_date": "2018-05-13",
+    "picker": "Turner"
   },
   {
     "title": "Barton Fink",
@@ -1029,7 +1107,9 @@
     "letterboxd_average_rating": 4.06,
     "cover_image": "../imgs/barton-fink/cover.jpg",
     "hero_image": "../imgs/barton-fink/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barton%20Fink%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barton%20Fink%20soundtrack",
+    "release_date": "1991-05-18",
+    "picker": "Jake"
   },
   {
     "title": "The Color of Money",
@@ -1055,7 +1135,9 @@
     "letterboxd_average_rating": 3.75,
     "cover_image": "../imgs/the-color-of-money/cover.jpg",
     "hero_image": "../imgs/the-color-of-money/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Color%20of%20Money%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Color%20of%20Money%20soundtrack",
+    "release_date": "1986-10-08",
+    "picker": "Alec"
   },
   {
     "title": "Magnolia",
@@ -1082,7 +1164,9 @@
     "letterboxd_average_rating": 4.23,
     "cover_image": "../imgs/magnolia/cover.jpg",
     "hero_image": "../imgs/magnolia/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Magnolia%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Magnolia%20soundtrack",
+    "release_date": "1999-12-08",
+    "picker": "Brian"
   },
   {
     "title": "Stalker",
@@ -1107,7 +1191,9 @@
     "letterboxd_average_rating": 4.39,
     "cover_image": "../imgs/stalker/cover.jpg",
     "hero_image": "../imgs/stalker/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Stalker%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Stalker%20soundtrack",
+    "release_date": "1979-05-25",
+    "picker": "Derek"
   },
   {
     "title": "The Wind That Shakes the Barley",
@@ -1134,7 +1220,9 @@
     "letterboxd_average_rating": 4.02,
     "cover_image": "../imgs/the-wind-that-shakes-the-barley/cover.jpg",
     "hero_image": "../imgs/the-wind-that-shakes-the-barley/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Wind%20That%20Shakes%20the%20Barley%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Wind%20That%20Shakes%20the%20Barley%20soundtrack",
+    "release_date": "2006-05-18",
+    "picker": "Nate"
   },
   {
     "title": "Fried Green Tomatoes",
@@ -1159,7 +1247,9 @@
     "letterboxd_average_rating": 4.02,
     "cover_image": "../imgs/fried-green-tomatoes/cover.jpg",
     "hero_image": "../imgs/fried-green-tomatoes/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fried%20Green%20Tomatoes%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fried%20Green%20Tomatoes%20soundtrack",
+    "release_date": "1991-12-27",
+    "picker": "Zack"
   },
   {
     "title": "Mishima: A Life in Four Chapters",
@@ -1185,7 +1275,9 @@
     "letterboxd_average_rating": 4.42,
     "cover_image": "../imgs/mishima-a-life-in-four-chapters/cover.jpg",
     "hero_image": "../imgs/mishima-a-life-in-four-chapters/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Mishima%3A%20A%20Life%20in%20Four%20Chapters%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Mishima%3A%20A%20Life%20in%20Four%20Chapters%20soundtrack",
+    "release_date": "1985-05-15",
+    "picker": "Turner"
   },
   {
     "title": "Weird: The Al Yankovic Story",
@@ -1212,7 +1304,9 @@
     "letterboxd_average_rating": 3.5,
     "cover_image": "../imgs/weird-the-al-yankovic-story/cover.jpg",
     "hero_image": "../imgs/weird-the-al-yankovic-story/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Weird%3A%20The%20Al%20Yankovic%20Story%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Weird%3A%20The%20Al%20Yankovic%20Story%20soundtrack",
+    "release_date": "2022-09-08",
+    "picker": "Jake"
   },
   {
     "title": "Lost Highway",
@@ -1237,7 +1331,9 @@
     "letterboxd_average_rating": 4.12,
     "cover_image": "../imgs/lost-highway/cover.jpg",
     "hero_image": "../imgs/lost-highway/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20Highway%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20Highway%20soundtrack",
+    "release_date": "1997-01-15",
+    "picker": "Brian"
   },
   {
     "title": "The Shining",
@@ -1266,7 +1362,9 @@
     "letterboxd_average_rating": 4.21,
     "cover_image": "../imgs/the-shining/cover.jpg",
     "hero_image": "../imgs/the-shining/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Shining%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Shining%20soundtrack",
+    "release_date": "1980-05-23",
+    "picker": "Alec"
   },
   {
     "title": "Tusk",
@@ -1291,7 +1389,9 @@
     "letterboxd_average_rating": 2.39,
     "cover_image": "../imgs/tusk/cover.jpg",
     "hero_image": "../imgs/tusk/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tusk%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tusk%20soundtrack",
+    "release_date": "2014-09-06",
+    "picker": "Derek"
   },
   {
     "title": "Signs",
@@ -1317,7 +1417,9 @@
     "letterboxd_average_rating": 3.53,
     "cover_image": "../imgs/signs/cover.jpg",
     "hero_image": "../imgs/signs/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Signs%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Signs%20soundtrack",
+    "release_date": "2002-07-29",
+    "picker": "Zack"
   },
   {
     "title": "Delicatessen",
@@ -1343,7 +1445,9 @@
     "letterboxd_average_rating": 3.82,
     "cover_image": "../imgs/delicatessen/cover.jpg",
     "hero_image": "../imgs/delicatessen/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Delicatessen%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Delicatessen%20soundtrack",
+    "release_date": "1991-04-17",
+    "picker": "Turner"
   },
   {
     "title": "The Usual Suspects",
@@ -1371,7 +1475,9 @@
     "letterboxd_average_rating": 4.08,
     "cover_image": "../imgs/the-usual-suspects/cover.jpg",
     "hero_image": "../imgs/the-usual-suspects/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Usual%20Suspects%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Usual%20Suspects%20soundtrack",
+    "release_date": "1995-01-25",
+    "picker": "Jake"
   },
   {
     "title": "Contact",
@@ -1398,7 +1504,9 @@
     "letterboxd_average_rating": 3.83,
     "cover_image": "../imgs/contact/cover.jpg",
     "hero_image": "../imgs/contact/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Contact%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Contact%20soundtrack",
+    "release_date": "1997-07-01",
+    "picker": "Derek"
   },
   {
     "title": "In the Shadow of the Moon",
@@ -1423,7 +1531,9 @@
     "letterboxd_average_rating": 2.76,
     "cover_image": "../imgs/in-the-shadow-of-the-moon/cover.jpg",
     "hero_image": "../imgs/in-the-shadow-of-the-moon/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Shadow%20of%20the%20Moon%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Shadow%20of%20the%20Moon%20soundtrack",
+    "release_date": "2019-09-21",
+    "picker": "Zack"
   },
   {
     "title": "Barbarian",
@@ -1449,7 +1559,9 @@
     "letterboxd_average_rating": 3.43,
     "cover_image": "../imgs/barbarian/cover.jpg",
     "hero_image": "../imgs/barbarian/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barbarian%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barbarian%20soundtrack",
+    "release_date": "2022-08-29",
+    "picker": "Turner"
   },
   {
     "title": "The Pelican Brief",
@@ -1474,7 +1586,9 @@
     "letterboxd_average_rating": 3.34,
     "cover_image": "../imgs/the-pelican-brief/cover.jpg",
     "hero_image": "../imgs/the-pelican-brief/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Pelican%20Brief%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Pelican%20Brief%20soundtrack",
+    "release_date": "1993-09-17",
+    "picker": "Jake"
   },
   {
     "title": "Sunshine",
@@ -1499,7 +1613,9 @@
     "letterboxd_average_rating": 3.73,
     "cover_image": "../imgs/sunshine/cover.jpg",
     "hero_image": "../imgs/sunshine/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Sunshine%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Sunshine%20soundtrack",
+    "release_date": "2007-03-23",
+    "picker": "Derek"
   },
   {
     "title": "Oldboy",
@@ -1526,7 +1642,9 @@
     "letterboxd_average_rating": 4.36,
     "cover_image": "../imgs/oldboy/cover.jpg",
     "hero_image": "../imgs/oldboy/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Oldboy%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Oldboy%20soundtrack",
+    "release_date": "2003-11-21",
+    "picker": "Turner"
   },
   {
     "title": "Con Air",
@@ -1552,7 +1670,9 @@
     "letterboxd_average_rating": 3.47,
     "cover_image": "../imgs/con-air/cover.jpg",
     "hero_image": "../imgs/con-air/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Con%20Air%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Con%20Air%20soundtrack",
+    "release_date": "1997-06-02",
+    "picker": "Jake"
   },
   {
     "title": "The Thin Red Line",
@@ -1579,6 +1699,8 @@
     "letterboxd_average_rating": 4.09,
     "cover_image": "../imgs/the-thin-red-line/cover.jpg",
     "hero_image": "../imgs/the-thin-red-line/hero.jpg",
-    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Thin%20Red%20Line%20soundtrack%20first%20song"
+    "soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Thin%20Red%20Line%20soundtrack",
+    "release_date": "1998-12-22",
+    "picker": "Alec"
   }
 ]

@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Alec",
+    "picked_movies": [
+      "Hero",
+      "The Color of Money",
+      "The Shining",
+      "The Thin Red Line"
+    ]
+  },
+  {
+    "name": "Brian",
+    "picked_movies": [
+      "PlayTime",
+      "Cure",
+      "Fateful Findings",
+      "Ikiru",
+      "Harakiri",
+      "Battlefield Earth",
+      "Still Life",
+      "Once Upon a Time in the West",
+      "Magnolia",
+      "Lost Highway"
+    ]
+  },
+  {
+    "name": "Derek",
+    "picked_movies": [
+      "Stalker",
+      "Tusk",
+      "Contact",
+      "Sunshine"
+    ]
+  },
+  {
+    "name": "Jake",
+    "picked_movies": [
+      "Predator",
+      "The Ministry of Ungentlemanly Warfare",
+      "Tropic Thunder",
+      "Misery",
+      "Total Recall",
+      "A Scanner Darkly",
+      "Barton Fink",
+      "Weird: The Al Yankovic Story",
+      "The Usual Suspects",
+      "The Pelican Brief",
+      "Con Air"
+    ]
+  },
+  {
+    "name": "Nate",
+    "picked_movies": [
+      "Hoop Dreams",
+      "Walker",
+      "Kes",
+      "Ghost Dog: The Way of the Samurai",
+      "Hard Boiled",
+      "Nashville",
+      "Barry Lyndon",
+      "Portrait of a Lady on Fire",
+      "The Wind That Shakes the Barley"
+    ]
+  },
+  {
+    "name": "Turner",
+    "picked_movies": [
+      "The Elephant Man",
+      "The Castle of Cagliostro",
+      "Miami Connection",
+      "Adaptation.",
+      "Cinema Paradiso",
+      "The Act of Killing",
+      "One Cut of the Dead",
+      "Climax",
+      "Mishima: A Life in Four Chapters",
+      "Delicatessen",
+      "Barbarian",
+      "Oldboy"
+    ]
+  },
+  {
+    "name": "Zack",
+    "picked_movies": [
+      "In the Mouth of Madness",
+      "Possession",
+      "Lost in Starlight",
+      "The Muppet Christmas Carol",
+      "Bring Her Back",
+      "Willow",
+      "Twister",
+      "Tremors",
+      "Fried Green Tomatoes",
+      "Signs",
+      "In the Shadow of the Moon"
+    ]
+  }
+]
