@@ -1,0 +1,307 @@
+[
+  {
+    "name": "Jacques Tati",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/eNZoS6LrQE2E4o71w7A6dBUhYoo.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jacques-tati/"
+  },
+  {
+    "name": "Steve James",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/1n01wuRSyi7ZOdzo4KGoDUZt8HB.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/steve-james-2/"
+  },
+  {
+    "name": "John Carpenter",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/3Qp0mg61u1qSZNJh30BFEUZrIMG.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/john-carpenter/"
+  },
+  {
+    "name": "David Lynch",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/wwBzRDoIW6Ld64h6OkQ6ImCZKsR.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/david-lynch/"
+  },
+  {
+    "name": "John McTiernan",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/yVfDkVbgQHD1A7JSV8Z47EjB1mU.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/john-mctiernan/"
+  },
+  {
+    "name": "Kiyoshi Kurosawa",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/jddYE0uzNicgSPFKDTV29OUPhjP.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/kiyoshi-kurosawa/"
+  },
+  {
+    "name": "Alex Cox",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/z6EfePu3eDjgvws8IiwzYqzD1Wr.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/alex-cox/"
+  },
+  {
+    "name": "Andrzej Żuławski",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/A9OzmL6AJmqGfqEyGo1pvG3o8Fo.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/andrzej-zuawski/"
+  },
+  {
+    "name": "Hayao Miyazaki",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/ouhjt9KugzhWtdEyBPipihB3ic8.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/hayao-miyazaki/"
+  },
+  {
+    "name": "Guy Ritchie",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/9pLUnjMgIEWXi0mlHYzie9cKUTD.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/guy-ritchie/"
+  },
+  {
+    "name": "Neil Breen",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/oY5nkstjUWa0otxO752Eluby82q.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/neil-breen/"
+  },
+  {
+    "name": "Ken Loach",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/vGtkrPgNeK3xkbbKTQ4vWD1VsEm.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/ken-loach/"
+  },
+  {
+    "name": "Han Ji-won",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/6rWUCFUCQBIpUVppOuDEgeKgHvA.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/han-ji-won-2/"
+  },
+  {
+    "name": "Y.K. Kim",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/oMIVusRZxEVTE6egVkpAFhcagSA.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/yk-kim/"
+  },
+  {
+    "name": "Richard Park Wu-sang",
+    "profile_picture_url": null,
+    "letterboxd_url": "https://letterboxd.com/director/richard-park-wu-sang/"
+  },
+  {
+    "name": "Ben Stiller",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/ben-stiller/"
+  },
+  {
+    "name": "Akira Kurosawa",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/ca8fRqLDfTJTCamLKHp70up23ET.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/akira-kurosawa/"
+  },
+  {
+    "name": "Jim Jarmusch",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/iMpIrvhoO9SZWhiDkSzaUt9Yd4N.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jim-jarmusch/"
+  },
+  {
+    "name": "Brian Henson",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/3YSu2Zvvf4SLmRJ1nU5KgoIVH8e.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/brian-henson/"
+  },
+  {
+    "name": "Spike Jonze",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/x2QeqEXvi3QjgTybvZ4mmqUf4qO.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/spike-jonze/"
+  },
+  {
+    "name": "Masaki Kobayashi",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/5epZ39mf1Ii7xOjqYx2YYq39y5X.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/masaki-kobayashi/"
+  },
+  {
+    "name": "John Woo",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/s7sDmQq8cegHnsTmD0u2eZ4ArYZ.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/john-woo/"
+  },
+  {
+    "name": "Michael Philippou",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/zpkBlS9F4FGbNxaOQY2AuvL18Q8.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/michael-philippou/"
+  },
+  {
+    "name": "Danny Philippou",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/zzf84gR6R6D5ZJDLY8jQH5tsfDc.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/danny-philippou/"
+  },
+  {
+    "name": "Giuseppe Tornatore",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/t5PurTT9QuvV5Xs9Q2JzVui5oqF.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/giuseppe-tornatore/"
+  },
+  {
+    "name": "Rob Reiner",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/rob-reiner/"
+  },
+  {
+    "name": "Zhang Yimou",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/kxFHPOMBMdWkY5INxX9ZSfQXoGg.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/zhang-yimou/"
+  },
+  {
+    "name": "Roger Christian",
+    "profile_picture_url": null,
+    "letterboxd_url": "https://letterboxd.com/director/roger-christian/"
+  },
+  {
+    "name": "Robert Altman",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/wB1R6patGi35oaxKU5PWEGJlIZg.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/robert-altman/"
+  },
+  {
+    "name": "Ron Howard",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/ron-howard/"
+  },
+  {
+    "name": "Joshua Oppenheimer",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/dHlrnmh2X0xZYmEfEwcsLTuarAD.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/joshua-oppenheimer/"
+  },
+  {
+    "name": "Paul Verhoeven",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/r8k5pnuKZN3PUIizakuiTzEdjJJ.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/paul-verhoeven-3/"
+  },
+  {
+    "name": "Jia Zhangke",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/oMWMIBAjyAscFe3xlqJ5Qugg6yS.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jia-zhangke/"
+  },
+  {
+    "name": "Stanley Kubrick",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/yFT0VyIelI9aegZrsAwOG5iVP4v.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/stanley-kubrick/"
+  },
+  {
+    "name": "Jan de Bont",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/evj9vN5pxxjr4aFLZRvniU0gzof.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jan-de-bont/"
+  },
+  {
+    "name": "Shinichiro Ueda",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/mEWWbK3eJkPSYqn4EvW8tD0fLDl.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/shinichiro-ueda/"
+  },
+  {
+    "name": "Richard Linklater",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/xSctxeZQzQbZoaxIvcDeHlDjbiN.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/richard-linklater/"
+  },
+  {
+    "name": "Sergio Leone",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/2576qoW8l9Z1nKGM10ar60aIwUu.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/sergio-leone/"
+  },
+  {
+    "name": "Céline Sciamma",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/4B5Bt47HYTObsde1einBDha03ka.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/celine-sciamma/"
+  },
+  {
+    "name": "Ron Underwood",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/3MxNvsTCxQIuAmEnmr5lRgxS20G.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/ron-underwood/"
+  },
+  {
+    "name": "Gaspar Noé",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/wyUEwuZr3ATzltxxS4puwT5RS0b.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/gaspar-noe/"
+  },
+  {
+    "name": "Joel Coen",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/rgVaJNkZCgMarUcZuUAsVfXMWk3.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/joel-coen/"
+  },
+  {
+    "name": "Martin Scorsese",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/martin-scorsese/"
+  },
+  {
+    "name": "Paul Thomas Anderson",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/wKAs2LtLYSUzt3ZZ8pnxMwuEWuR.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/paul-thomas-anderson/"
+  },
+  {
+    "name": "Andrei Tarkovsky",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/mytn9s5kc6CqzKZtbuJ73oA6ujy.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/andrei-tarkovsky/"
+  },
+  {
+    "name": "Jon Avnet",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/c8iDOTe30SgubSZK9hF4rS5tQDZ.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jon-avnet/"
+  },
+  {
+    "name": "Paul Schrader",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/ctRxgCUSRFudwFaPG2AanL71Y3V.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/paul-schrader/"
+  },
+  {
+    "name": "Eric Appel",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/vRbnqV3te2xSsz3VPXZi8rKTBti.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/eric-appel/"
+  },
+  {
+    "name": "Kevin Smith",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/g8sC36zUTkSTh7y9HjWa4Rbr0JP.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/kevin-smith/"
+  },
+  {
+    "name": "M. Night Shyamalan",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/tOhFWjauKvJgjCVLJFnhbBCZuxZ.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/m-night-shyamalan/"
+  },
+  {
+    "name": "Jean-Pierre Jeunet",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/4DhPaNaxYnkgxVJHVLyL5gKmKpG.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jean-pierre-jeunet/"
+  },
+  {
+    "name": "Marc Caro",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/efDW1xahbkZYBiZRVf8nMS2UfjU.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/marc-caro/"
+  },
+  {
+    "name": "Bryan Singer",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/ts06thbCv9Ug2mNpcbcrmLGRL4Q.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/bryan-singer/"
+  },
+  {
+    "name": "Robert Zemeckis",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/lPYDQ5LYNJ12rJZENtyASmVZ1Ql.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/robert-zemeckis/"
+  },
+  {
+    "name": "Jim Mickle",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/YMGKGNToDZKTThNh305sMFCPSW.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/jim-mickle/"
+  },
+  {
+    "name": "Zach Cregger",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/zach-cregger/"
+  },
+  {
+    "name": "Alan J. Pakula",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/wo1wSAMUc5jhq3jiLzqOq518EVS.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/alan-j-pakula/"
+  },
+  {
+    "name": "Danny Boyle",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/b5qQpFHmgNyvV1t81ou17Jt2fRj.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/danny-boyle/"
+  },
+  {
+    "name": "Park Chan-wook",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/jsSFCVB7MhuVbSLwTgESiXEiNjt.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/park-chan-wook/"
+  },
+  {
+    "name": "Simon West",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/yQpwEIsszmeVCmEAp8yrPP8LtvS.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/simon-west/"
+  },
+  {
+    "name": "Terrence Malick",
+    "profile_picture_url": "https://image.tmdb.org/t/p/w500/hJMFJrhPKnCGWvgis3y3cpksXQi.jpg",
+    "letterboxd_url": "https://letterboxd.com/director/terrence-malick/"
+  }
+]

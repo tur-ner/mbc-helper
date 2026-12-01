@@ -1,0 +1,1584 @@
+[
+  {
+    "title": "PlayTime",
+    "link": "https://letterboxd.com/film/playtime/",
+    "director": [
+      "Jacques Tati"
+    ],
+    "top_actors": [
+      "Jacques Tati",
+      "Barbara Dennek",
+      "Rita Maiden",
+      "France Rumilly",
+      "France Delahalle"
+    ],
+    "language": [
+      "German",
+      "French",
+      "English"
+    ],
+    "length_minutes": 115,
+    "composer": [
+      "Francis Lemarque"
+    ],
+    "letterboxd_average_rating": 4.19,
+    "cover_image": "../imgs/playtime/cover.jpg",
+    "hero_image": "../imgs/playtime/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=PlayTime%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Hoop Dreams",
+    "link": "https://letterboxd.com/film/hoop-dreams/",
+    "director": [
+      "Steve James"
+    ],
+    "top_actors": [
+      "William Gates",
+      "Arthur Agee",
+      "Emma Gates",
+      "Curtis Gates",
+      "Sheila Agee"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 174,
+    "composer": [
+      "Ben Sidran"
+    ],
+    "letterboxd_average_rating": 4.43,
+    "cover_image": "../imgs/hoop-dreams/cover.jpg",
+    "hero_image": "../imgs/hoop-dreams/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hoop%20Dreams%20soundtrack%20first%20song"
+  },
+  {
+    "title": "In the Mouth of Madness",
+    "link": "https://letterboxd.com/film/in-the-mouth-of-madness/",
+    "director": [
+      "John Carpenter"
+    ],
+    "top_actors": [
+      "Sam Neill",
+      "Julie Carmen",
+      "Jürgen Prochnow",
+      "David Warner",
+      "John Glover"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 95,
+    "composer": [
+      "John Carpenter",
+      "Jim Lang"
+    ],
+    "letterboxd_average_rating": 3.81,
+    "cover_image": "../imgs/in-the-mouth-of-madness/cover.jpg",
+    "hero_image": "../imgs/in-the-mouth-of-madness/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Mouth%20of%20Madness%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Elephant Man",
+    "link": "https://letterboxd.com/film/the-elephant-man/",
+    "director": [
+      "David Lynch"
+    ],
+    "top_actors": [
+      "Anthony Hopkins",
+      "John Hurt",
+      "Anne Bancroft",
+      "John Gielgud",
+      "Wendy Hiller"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 124,
+    "composer": [
+      "John Morris"
+    ],
+    "letterboxd_average_rating": 4.32,
+    "cover_image": "../imgs/the-elephant-man/cover.jpg",
+    "hero_image": "../imgs/the-elephant-man/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Elephant%20Man%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Predator",
+    "link": "https://letterboxd.com/film/predator/",
+    "director": [
+      "John McTiernan"
+    ],
+    "top_actors": [
+      "Arnold Schwarzenegger",
+      "Carl Weathers",
+      "Kevin Peter Hall",
+      "Elpidia Carrillo",
+      "Bill Duke"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "length_minutes": 107,
+    "composer": [
+      "Alan Silvestri"
+    ],
+    "letterboxd_average_rating": 3.78,
+    "cover_image": "../imgs/predator/cover.jpg",
+    "hero_image": "../imgs/predator/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Predator%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Cure",
+    "link": "https://letterboxd.com/film/cure/",
+    "director": [
+      "Kiyoshi Kurosawa"
+    ],
+    "top_actors": [
+      "Koji Yakusho",
+      "Masato Hagiwara",
+      "Tsuyoshi Ujiki",
+      "Anna Nakagawa",
+      "Yukijiro Hotaru"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "length_minutes": 111,
+    "composer": [
+      "Gary Ashiya"
+    ],
+    "letterboxd_average_rating": 4.28,
+    "cover_image": "../imgs/cure/cover.jpg",
+    "hero_image": "../imgs/cure/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cure%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Walker",
+    "link": "https://letterboxd.com/film/walker/",
+    "director": [
+      "Alex Cox"
+    ],
+    "top_actors": [
+      "Ed Harris",
+      "Richard Masur",
+      "René Auberjonois",
+      "Keith Szarabajka",
+      "Sy Richardson"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "length_minutes": 95,
+    "composer": [
+      "Joe Strummer"
+    ],
+    "letterboxd_average_rating": 3.84,
+    "cover_image": "../imgs/walker/cover.jpg",
+    "hero_image": "../imgs/walker/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Walker%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Possession",
+    "link": "https://letterboxd.com/film/possession/",
+    "director": [
+      "Andrzej Żuławski"
+    ],
+    "top_actors": [
+      "Isabelle Adjani",
+      "Sam Neill",
+      "Margit Carstensen",
+      "Heinz Bennent",
+      "Johanna Hofer"
+    ],
+    "language": [
+      "English",
+      "French",
+      "German"
+    ],
+    "length_minutes": 124,
+    "composer": [
+      "Andrzej Korzyński"
+    ],
+    "letterboxd_average_rating": 4.02,
+    "cover_image": "../imgs/possession/cover.jpg",
+    "hero_image": "../imgs/possession/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Possession%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Castle of Cagliostro",
+    "link": "https://letterboxd.com/film/the-castle-of-cagliostro/",
+    "director": [
+      "Hayao Miyazaki"
+    ],
+    "top_actors": [
+      "Yasuo Yamada",
+      "Kiyoshi Kobayashi",
+      "Eiko Masuyama",
+      "Makio Inoue",
+      "Gorō Naya"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "length_minutes": 102,
+    "composer": [
+      "Yuji Ohno"
+    ],
+    "letterboxd_average_rating": 4.04,
+    "cover_image": "../imgs/the-castle-of-cagliostro/cover.jpg",
+    "hero_image": "../imgs/the-castle-of-cagliostro/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Castle%20of%20Cagliostro%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Ministry of Ungentlemanly Warfare",
+    "link": "https://letterboxd.com/film/the-ministry-of-ungentlemanly-warfare/",
+    "director": [
+      "Guy Ritchie"
+    ],
+    "top_actors": [
+      "Henry Cavill",
+      "Eiza González",
+      "Alan Ritchson",
+      "Henry Golding",
+      "Cary Elwes"
+    ],
+    "language": [
+      "German",
+      "Spanish",
+      "English",
+      "Yoruba",
+      "Italian"
+    ],
+    "length_minutes": 120,
+    "composer": [
+      "Chris Benstead"
+    ],
+    "letterboxd_average_rating": 3.22,
+    "cover_image": "../imgs/the-ministry-of-ungentlemanly-warfare/cover.jpg",
+    "hero_image": "../imgs/the-ministry-of-ungentlemanly-warfare/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Ministry%20of%20Ungentlemanly%20Warfare%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Fateful Findings",
+    "link": "https://letterboxd.com/film/fateful-findings/",
+    "director": [
+      "Neil Breen"
+    ],
+    "top_actors": [
+      "Neil Breen",
+      "Klara Landrat",
+      "Jennifer Autry",
+      "David Silva",
+      "Gloria Hoffman"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 100,
+    "composer": null,
+    "letterboxd_average_rating": 2.54,
+    "cover_image": "../imgs/fateful-findings/cover.jpg",
+    "hero_image": "../imgs/fateful-findings/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fateful%20Findings%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Kes",
+    "link": "https://letterboxd.com/film/kes/",
+    "director": [
+      "Ken Loach"
+    ],
+    "top_actors": [
+      "David Bradley",
+      "Freddie Fletcher",
+      "Lynne Perrie",
+      "Colin Welland",
+      "Brian Glover"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 111,
+    "composer": [
+      "John Cameron"
+    ],
+    "letterboxd_average_rating": 4.24,
+    "cover_image": "../imgs/kes/cover.jpg",
+    "hero_image": "../imgs/kes/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Kes%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Lost in Starlight",
+    "link": "https://letterboxd.com/film/lost-in-starlight/",
+    "director": [
+      "Han Ji-won"
+    ],
+    "top_actors": [
+      "Kim Tae-ri",
+      "Hong Kyung",
+      "Sharon Kwon",
+      "Kang Ku-han",
+      "An Young-mi"
+    ],
+    "language": [
+      "Korean",
+      "English"
+    ],
+    "length_minutes": 96,
+    "composer": [
+      "Park Sung-jun"
+    ],
+    "letterboxd_average_rating": 3.93,
+    "cover_image": "../imgs/lost-in-starlight/cover.jpg",
+    "hero_image": "../imgs/lost-in-starlight/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20in%20Starlight%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Miami Connection",
+    "link": "https://letterboxd.com/film/miami-connection/",
+    "director": [
+      "Y.K. Kim",
+      "Richard Park Wu-sang"
+    ],
+    "top_actors": [
+      "Y.K. Kim",
+      "Vincent Hirsch",
+      "Joseph Diamand",
+      "Maurice Smith",
+      "Angelo Janotti"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 87,
+    "composer": [
+      "Jon McCallum"
+    ],
+    "letterboxd_average_rating": 3.19,
+    "cover_image": "../imgs/miami-connection/cover.jpg",
+    "hero_image": "../imgs/miami-connection/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Miami%20Connection%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Tropic Thunder",
+    "link": "https://letterboxd.com/film/tropic-thunder/",
+    "director": [
+      "Ben Stiller"
+    ],
+    "top_actors": [
+      "Ben Stiller",
+      "Robert Downey Jr.",
+      "Jack Black",
+      "Jay Baruchel",
+      "Brandon T. Jackson"
+    ],
+    "language": [
+      "English",
+      "Chinese"
+    ],
+    "length_minutes": 107,
+    "composer": [
+      "Theodore Shapiro"
+    ],
+    "letterboxd_average_rating": 3.65,
+    "cover_image": "../imgs/tropic-thunder/cover.jpg",
+    "hero_image": "../imgs/tropic-thunder/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tropic%20Thunder%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Ikiru",
+    "link": "https://letterboxd.com/film/ikiru/",
+    "director": [
+      "Akira Kurosawa"
+    ],
+    "top_actors": [
+      "Takashi Shimura",
+      "Haruo Tanaka",
+      "Nobuo Kaneko",
+      "Bokuzen Hidari",
+      "Miki Odagiri"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "length_minutes": 143,
+    "composer": [
+      "Fumio Hayasaka"
+    ],
+    "letterboxd_average_rating": 4.52,
+    "cover_image": "../imgs/ikiru/cover.jpg",
+    "hero_image": "../imgs/ikiru/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ikiru%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Ghost Dog: The Way of the Samurai",
+    "link": "https://letterboxd.com/film/ghost-dog-the-way-of-the-samurai/",
+    "director": [
+      "Jim Jarmusch"
+    ],
+    "top_actors": [
+      "Forest Whitaker",
+      "John Tormey",
+      "Cliff Gorman",
+      "Frank Minucci",
+      "Richard Portnow"
+    ],
+    "language": [
+      "English",
+      "French"
+    ],
+    "length_minutes": 117,
+    "composer": [
+      "RZA"
+    ],
+    "letterboxd_average_rating": 4.07,
+    "cover_image": "../imgs/ghost-dog-the-way-of-the-samurai/cover.jpg",
+    "hero_image": "../imgs/ghost-dog-the-way-of-the-samurai/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Ghost%20Dog%3A%20The%20Way%20of%20the%20Samurai%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Muppet Christmas Carol",
+    "link": "https://letterboxd.com/film/the-muppet-christmas-carol/",
+    "director": [
+      "Brian Henson"
+    ],
+    "top_actors": [
+      "Michael Caine",
+      "Dave Goelz",
+      "Steve Whitmire",
+      "Jerry Nelson",
+      "Frank Oz"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 86,
+    "composer": [
+      "Miles Goodman"
+    ],
+    "letterboxd_average_rating": 4.05,
+    "cover_image": "../imgs/the-muppet-christmas-carol/cover.jpg",
+    "hero_image": "../imgs/the-muppet-christmas-carol/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Muppet%20Christmas%20Carol%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Adaptation.",
+    "link": "https://letterboxd.com/film/adaptation/",
+    "director": [
+      "Spike Jonze"
+    ],
+    "top_actors": [
+      "Nicolas Cage",
+      "Meryl Streep",
+      "Chris Cooper",
+      "Tilda Swinton",
+      "Jay Tavare"
+    ],
+    "language": [
+      "English",
+      "Latin"
+    ],
+    "length_minutes": 115,
+    "composer": [
+      "Carter Burwell"
+    ],
+    "letterboxd_average_rating": 4.1,
+    "cover_image": "../imgs/adaptation/cover.jpg",
+    "hero_image": "../imgs/adaptation/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Adaptation.%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Harakiri",
+    "link": "https://letterboxd.com/film/harakiri/",
+    "director": [
+      "Masaki Kobayashi"
+    ],
+    "top_actors": [
+      "Tatsuya Nakadai",
+      "Akira Ishihama",
+      "Shima Iwashita",
+      "Tetsuro Tamba",
+      "Masao Mishima"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "length_minutes": 135,
+    "composer": [
+      "Toru Takemitsu"
+    ],
+    "letterboxd_average_rating": 4.68,
+    "cover_image": "../imgs/harakiri/cover.jpg",
+    "hero_image": "../imgs/harakiri/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Harakiri%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Hard Boiled",
+    "link": "https://letterboxd.com/film/hard-boiled/",
+    "director": [
+      "John Woo"
+    ],
+    "top_actors": [
+      "Chow Yun-Fat",
+      "Tony Leung Chiu-wai",
+      "Anthony Wong Chau-Sang",
+      "Teresa Mo Shun-Kwan",
+      "Philip Chan Yan-Kin"
+    ],
+    "language": [
+      "Cantonese",
+      "Chinese",
+      "English"
+    ],
+    "length_minutes": 126,
+    "composer": [
+      "Michael Gibbs",
+      "James Wong Jim"
+    ],
+    "letterboxd_average_rating": 4.2,
+    "cover_image": "../imgs/hard-boiled/cover.jpg",
+    "hero_image": "../imgs/hard-boiled/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hard%20Boiled%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Bring Her Back",
+    "link": "https://letterboxd.com/film/bring-her-back/",
+    "director": [
+      "Michael Philippou",
+      "Danny Philippou"
+    ],
+    "top_actors": [
+      "Billy Barratt",
+      "Sally Hawkins",
+      "Mischa Heywood",
+      "Jonah Wren Phillips",
+      "Stephen Phillips"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 104,
+    "composer": [
+      "Cornel Wilczek"
+    ],
+    "letterboxd_average_rating": 3.68,
+    "cover_image": "../imgs/bring-her-back/cover.jpg",
+    "hero_image": "../imgs/bring-her-back/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Bring%20Her%20Back%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Cinema Paradiso",
+    "link": "https://letterboxd.com/film/cinema-paradiso/",
+    "director": [
+      "Giuseppe Tornatore"
+    ],
+    "top_actors": [
+      "Philippe Noiret",
+      "Jacques Perrin",
+      "Marco Leonardi",
+      "Salvatore Cascio",
+      "Agnese Nano"
+    ],
+    "language": [
+      "Italian"
+    ],
+    "length_minutes": 155,
+    "composer": [
+      "Ennio Morricone"
+    ],
+    "letterboxd_average_rating": 4.52,
+    "cover_image": "../imgs/cinema-paradiso/cover.jpg",
+    "hero_image": "../imgs/cinema-paradiso/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Cinema%20Paradiso%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Misery",
+    "link": "https://letterboxd.com/film/misery/",
+    "director": [
+      "Rob Reiner"
+    ],
+    "top_actors": [
+      "Kathy Bates",
+      "James Caan",
+      "Richard Farnsworth",
+      "Lauren Bacall",
+      "Frances Sternhagen"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 107,
+    "composer": [
+      "Marc Shaiman"
+    ],
+    "letterboxd_average_rating": 4,
+    "cover_image": "../imgs/misery/cover.jpg",
+    "hero_image": "../imgs/misery/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Misery%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Hero",
+    "link": "https://letterboxd.com/film/hero-2002/",
+    "director": [
+      "Zhang Yimou"
+    ],
+    "top_actors": [
+      "Jet Li",
+      "Tony Leung Chiu-wai",
+      "Maggie Cheung",
+      "Donnie Yen",
+      "Zhang Ziyi"
+    ],
+    "language": [
+      "Chinese"
+    ],
+    "length_minutes": 99,
+    "composer": [
+      "Tan Dun"
+    ],
+    "letterboxd_average_rating": 4.01,
+    "cover_image": "../imgs/hero/cover.jpg",
+    "hero_image": "../imgs/hero/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Hero%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Battlefield Earth",
+    "link": "https://letterboxd.com/film/battlefield-earth/",
+    "director": [
+      "Roger Christian"
+    ],
+    "top_actors": [
+      "John Travolta",
+      "Barry Pepper",
+      "Forest Whitaker",
+      "Kim Coates",
+      "Sabine Karsenti"
+    ],
+    "language": [
+      "French",
+      "English"
+    ],
+    "length_minutes": 117,
+    "composer": [
+      "Elia Cmiral"
+    ],
+    "letterboxd_average_rating": 1.26,
+    "cover_image": "../imgs/battlefield-earth/cover.jpg",
+    "hero_image": "../imgs/battlefield-earth/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Battlefield%20Earth%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Nashville",
+    "link": "https://letterboxd.com/film/nashville/",
+    "director": [
+      "Robert Altman"
+    ],
+    "top_actors": [
+      "David Arkin",
+      "Barbara Baxley",
+      "Ned Beatty",
+      "Karen Black",
+      "Ronee Blakley"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 160,
+    "composer": [
+      "Arlene Barnett",
+      "Jonnie Barnett",
+      "Karen Black",
+      "Ronee Blakley",
+      "Gary Busey",
+      "Juan Grizzle",
+      "Allan F. Nicholls",
+      "Dave Peel",
+      "Joe Raposo"
+    ],
+    "letterboxd_average_rating": 4.15,
+    "cover_image": "../imgs/nashville/cover.jpg",
+    "hero_image": "../imgs/nashville/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Nashville%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Willow",
+    "link": "https://letterboxd.com/film/willow/",
+    "director": [
+      "Ron Howard"
+    ],
+    "top_actors": [
+      "Warwick Davis",
+      "Val Kilmer",
+      "Joanne Whalley",
+      "Patricia Hayes",
+      "Gavan O'Herlihy"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 126,
+    "composer": [
+      "James Horner"
+    ],
+    "letterboxd_average_rating": 3.46,
+    "cover_image": "../imgs/willow/cover.jpg",
+    "hero_image": "../imgs/willow/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Willow%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Act of Killing",
+    "link": "https://letterboxd.com/film/the-act-of-killing/",
+    "director": [
+      "Joshua Oppenheimer"
+    ],
+    "top_actors": [
+      "Anwar Congo",
+      "Herman Koto",
+      "Syamsul Arifin",
+      "Ibrahim Sinik",
+      "Yapto Soerjosoemarno"
+    ],
+    "language": [
+      "Indonesian"
+    ],
+    "length_minutes": 159,
+    "composer": null,
+    "letterboxd_average_rating": 4.43,
+    "cover_image": "../imgs/the-act-of-killing/cover.jpg",
+    "hero_image": "../imgs/the-act-of-killing/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Act%20of%20Killing%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Total Recall",
+    "link": "https://letterboxd.com/film/total-recall/",
+    "director": [
+      "Paul Verhoeven"
+    ],
+    "top_actors": [
+      "Arnold Schwarzenegger",
+      "Rachel Ticotin",
+      "Sharon Stone",
+      "Michael Ironside",
+      "Marshall Bell"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 113,
+    "composer": [
+      "Jerry Goldsmith"
+    ],
+    "letterboxd_average_rating": 3.82,
+    "cover_image": "../imgs/total-recall/cover.jpg",
+    "hero_image": "../imgs/total-recall/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Total%20Recall%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Still Life",
+    "link": "https://letterboxd.com/film/still-life/",
+    "director": [
+      "Jia Zhangke"
+    ],
+    "top_actors": [
+      "Han Sanming",
+      "Zhao Tao",
+      "Wang Hongwei",
+      "Zhubin Li",
+      "Xiang Haiyu"
+    ],
+    "language": [
+      "Chinese"
+    ],
+    "length_minutes": 108,
+    "composer": [
+      "Lim Giong"
+    ],
+    "letterboxd_average_rating": 3.97,
+    "cover_image": "../imgs/still-life/cover.jpg",
+    "hero_image": "../imgs/still-life/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Still%20Life%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Barry Lyndon",
+    "link": "https://letterboxd.com/film/barry-lyndon/",
+    "director": [
+      "Stanley Kubrick"
+    ],
+    "top_actors": [
+      "Ryan O'Neal",
+      "Marisa Berenson",
+      "Patrick Magee",
+      "Hardy Krüger",
+      "Steven Berkoff"
+    ],
+    "language": [
+      "German",
+      "French",
+      "English"
+    ],
+    "length_minutes": 188,
+    "composer": [
+      "Leonard Rosenman"
+    ],
+    "letterboxd_average_rating": 4.42,
+    "cover_image": "../imgs/barry-lyndon/cover.jpg",
+    "hero_image": "../imgs/barry-lyndon/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barry%20Lyndon%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Twister",
+    "link": "https://letterboxd.com/film/twister/",
+    "director": [
+      "Jan de Bont"
+    ],
+    "top_actors": [
+      "Helen Hunt",
+      "Bill Paxton",
+      "Jami Gertz",
+      "Cary Elwes",
+      "Lois Smith"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 113,
+    "composer": [
+      "Mark Mancina"
+    ],
+    "letterboxd_average_rating": 3.33,
+    "cover_image": "../imgs/twister/cover.jpg",
+    "hero_image": "../imgs/twister/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Twister%20soundtrack%20first%20song"
+  },
+  {
+    "title": "One Cut of the Dead",
+    "link": "https://letterboxd.com/film/one-cut-of-the-dead/",
+    "director": [
+      "Shinichiro Ueda"
+    ],
+    "top_actors": [
+      "Takayuki Hamatsu",
+      "Yuzuki Akiyama",
+      "Kazuaki Nagaya",
+      "Harumi Shuhama",
+      "Mao"
+    ],
+    "language": [
+      "Japanese"
+    ],
+    "length_minutes": 96,
+    "composer": [
+      "Nobuhiro Suzuki",
+      "Shôma Itô",
+      "Kyle Nagai"
+    ],
+    "letterboxd_average_rating": 4.05,
+    "cover_image": "../imgs/one-cut-of-the-dead/cover.jpg",
+    "hero_image": "../imgs/one-cut-of-the-dead/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=One%20Cut%20of%20the%20Dead%20soundtrack%20first%20song"
+  },
+  {
+    "title": "A Scanner Darkly",
+    "link": "https://letterboxd.com/film/a-scanner-darkly/",
+    "director": [
+      "Richard Linklater"
+    ],
+    "top_actors": [
+      "Keanu Reeves",
+      "Robert Downey Jr.",
+      "Woody Harrelson",
+      "Winona Ryder",
+      "Rory Cochrane"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 100,
+    "composer": [
+      "Graham Reynolds"
+    ],
+    "letterboxd_average_rating": 3.6,
+    "cover_image": "../imgs/a-scanner-darkly/cover.jpg",
+    "hero_image": "../imgs/a-scanner-darkly/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=A%20Scanner%20Darkly%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Once Upon a Time in the West",
+    "link": "https://letterboxd.com/film/once-upon-a-time-in-the-west/",
+    "director": [
+      "Sergio Leone"
+    ],
+    "top_actors": [
+      "Claudia Cardinale",
+      "Henry Fonda",
+      "Jason Robards",
+      "Charles Bronson",
+      "Gabriele Ferzetti"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 166,
+    "composer": [
+      "Ennio Morricone"
+    ],
+    "letterboxd_average_rating": 4.39,
+    "cover_image": "../imgs/once-upon-a-time-in-the-west/cover.jpg",
+    "hero_image": "../imgs/once-upon-a-time-in-the-west/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Once%20Upon%20a%20Time%20in%20the%20West%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Portrait of a Lady on Fire",
+    "link": "https://letterboxd.com/film/portrait-of-a-lady-on-fire/",
+    "director": [
+      "Céline Sciamma"
+    ],
+    "top_actors": [
+      "Noémie Merlant",
+      "Adèle Haenel",
+      "Luàna Bajrami",
+      "Valeria Golino",
+      "Christel Baras"
+    ],
+    "language": [
+      "Italian",
+      "French"
+    ],
+    "length_minutes": 121,
+    "composer": [
+      "Arthur Simonini",
+      "Para One"
+    ],
+    "letterboxd_average_rating": 4.43,
+    "cover_image": "../imgs/portrait-of-a-lady-on-fire/cover.jpg",
+    "hero_image": "../imgs/portrait-of-a-lady-on-fire/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Portrait%20of%20a%20Lady%20on%20Fire%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Tremors",
+    "link": "https://letterboxd.com/film/tremors/",
+    "director": [
+      "Ron Underwood"
+    ],
+    "top_actors": [
+      "Kevin Bacon",
+      "Fred Ward",
+      "Finn Carter",
+      "Michael Gross",
+      "Reba McEntire"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 96,
+    "composer": [
+      "Ernest Troost"
+    ],
+    "letterboxd_average_rating": 3.53,
+    "cover_image": "../imgs/tremors/cover.jpg",
+    "hero_image": "../imgs/tremors/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tremors%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Climax",
+    "link": "https://letterboxd.com/film/climax-2018/",
+    "director": [
+      "Gaspar Noé"
+    ],
+    "top_actors": [
+      "Sofia Boutella",
+      "Romain Guillermic",
+      "Souheila Yacoub",
+      "Kiddy Smile",
+      "Claude-Emmanuelle Gajan-Maull"
+    ],
+    "language": [
+      "English",
+      "French"
+    ],
+    "length_minutes": 97,
+    "composer": [
+      "Thomas Bangalter"
+    ],
+    "letterboxd_average_rating": 3.76,
+    "cover_image": "../imgs/climax/cover.jpg",
+    "hero_image": "../imgs/climax/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Climax%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Barton Fink",
+    "link": "https://letterboxd.com/film/barton-fink/",
+    "director": [
+      "Joel Coen"
+    ],
+    "top_actors": [
+      "John Turturro",
+      "John Goodman",
+      "Judy Davis",
+      "Michael Lerner",
+      "John Mahoney"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 117,
+    "composer": [
+      "Carter Burwell"
+    ],
+    "letterboxd_average_rating": 4.06,
+    "cover_image": "../imgs/barton-fink/cover.jpg",
+    "hero_image": "../imgs/barton-fink/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barton%20Fink%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Color of Money",
+    "link": "https://letterboxd.com/film/the-color-of-money/",
+    "director": [
+      "Martin Scorsese"
+    ],
+    "top_actors": [
+      "Paul Newman",
+      "Tom Cruise",
+      "Mary Elizabeth Mastrantonio",
+      "Helen Shaver",
+      "John Turturro"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "length_minutes": 119,
+    "composer": [
+      "Robbie Robertson"
+    ],
+    "letterboxd_average_rating": 3.75,
+    "cover_image": "../imgs/the-color-of-money/cover.jpg",
+    "hero_image": "../imgs/the-color-of-money/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Color%20of%20Money%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Magnolia",
+    "link": "https://letterboxd.com/film/magnolia/",
+    "director": [
+      "Paul Thomas Anderson"
+    ],
+    "top_actors": [
+      "Tom Cruise",
+      "Philip Baker Hall",
+      "Philip Seymour Hoffman",
+      "Julianne Moore",
+      "William H. Macy"
+    ],
+    "language": [
+      "English",
+      "French",
+      "German"
+    ],
+    "length_minutes": 189,
+    "composer": [
+      "Jon Brion"
+    ],
+    "letterboxd_average_rating": 4.23,
+    "cover_image": "../imgs/magnolia/cover.jpg",
+    "hero_image": "../imgs/magnolia/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Magnolia%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Stalker",
+    "link": "https://letterboxd.com/film/stalker/",
+    "director": [
+      "Andrei Tarkovsky"
+    ],
+    "top_actors": [
+      "Alisa Freyndlikh",
+      "Aleksandr Kaydanovskiy",
+      "Anatoliy Solonitsyn",
+      "Mykola Hrynko",
+      "Natalya Abramova"
+    ],
+    "language": [
+      "Russian"
+    ],
+    "length_minutes": 162,
+    "composer": [
+      "Eduard Artemyev"
+    ],
+    "letterboxd_average_rating": 4.39,
+    "cover_image": "../imgs/stalker/cover.jpg",
+    "hero_image": "../imgs/stalker/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Stalker%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Wind That Shakes the Barley",
+    "link": "https://letterboxd.com/film/the-wind-that-shakes-the-barley/",
+    "director": [
+      "Ken Loach"
+    ],
+    "top_actors": [
+      "Cillian Murphy",
+      "Pádraic Delaney",
+      "Liam Cunningham",
+      "Orla Fitzgerald",
+      "Mary O'Riordan"
+    ],
+    "language": [
+      "Irish",
+      "Latin",
+      "English"
+    ],
+    "length_minutes": 127,
+    "composer": [
+      "George Fenton"
+    ],
+    "letterboxd_average_rating": 4.02,
+    "cover_image": "../imgs/the-wind-that-shakes-the-barley/cover.jpg",
+    "hero_image": "../imgs/the-wind-that-shakes-the-barley/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Wind%20That%20Shakes%20the%20Barley%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Fried Green Tomatoes",
+    "link": "https://letterboxd.com/film/fried-green-tomatoes/",
+    "director": [
+      "Jon Avnet"
+    ],
+    "top_actors": [
+      "Kathy Bates",
+      "Jessica Tandy",
+      "Mary-Louise Parker",
+      "Mary Stuart Masterson",
+      "Cicely Tyson"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 130,
+    "composer": [
+      "Thomas Newman"
+    ],
+    "letterboxd_average_rating": 4.02,
+    "cover_image": "../imgs/fried-green-tomatoes/cover.jpg",
+    "hero_image": "../imgs/fried-green-tomatoes/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Fried%20Green%20Tomatoes%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Mishima: A Life in Four Chapters",
+    "link": "https://letterboxd.com/film/mishima-a-life-in-four-chapters/",
+    "director": [
+      "Paul Schrader"
+    ],
+    "top_actors": [
+      "Ken Ogata",
+      "Masayuki Shionoya",
+      "Hiroshi Mikami",
+      "Junya Fukuda",
+      "Yuu Tokui"
+    ],
+    "language": [
+      "English",
+      "Japanese"
+    ],
+    "length_minutes": 121,
+    "composer": [
+      "Philip Glass"
+    ],
+    "letterboxd_average_rating": 4.42,
+    "cover_image": "../imgs/mishima-a-life-in-four-chapters/cover.jpg",
+    "hero_image": "../imgs/mishima-a-life-in-four-chapters/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Mishima%3A%20A%20Life%20in%20Four%20Chapters%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Weird: The Al Yankovic Story",
+    "link": "https://letterboxd.com/film/weird-the-al-yankovic-story-2022/",
+    "director": [
+      "Eric Appel"
+    ],
+    "top_actors": [
+      "Daniel Radcliffe",
+      "Evan Rachel Wood",
+      "Rainn Wilson",
+      "Toby Huss",
+      "Jack Lancaster"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "length_minutes": 108,
+    "composer": [
+      "Leo Birenberg",
+      "Zach Robinson"
+    ],
+    "letterboxd_average_rating": 3.5,
+    "cover_image": "../imgs/weird-the-al-yankovic-story/cover.jpg",
+    "hero_image": "../imgs/weird-the-al-yankovic-story/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Weird%3A%20The%20Al%20Yankovic%20Story%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Lost Highway",
+    "link": "https://letterboxd.com/film/lost-highway/",
+    "director": [
+      "David Lynch"
+    ],
+    "top_actors": [
+      "Patricia Arquette",
+      "Bill Pullman",
+      "Balthazar Getty",
+      "Robert Blake",
+      "Robert Loggia"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 134,
+    "composer": [
+      "Angelo Badalamenti"
+    ],
+    "letterboxd_average_rating": 4.12,
+    "cover_image": "../imgs/lost-highway/cover.jpg",
+    "hero_image": "../imgs/lost-highway/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Lost%20Highway%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Shining",
+    "link": "https://letterboxd.com/film/the-shining/",
+    "director": [
+      "Stanley Kubrick"
+    ],
+    "top_actors": [
+      "Jack Nicholson",
+      "Shelley Duvall",
+      "Danny Lloyd",
+      "Scatman Crothers",
+      "Barry Nelson"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 144,
+    "composer": [
+      "Wendy Carlos",
+      "Rachel Elkind",
+      "Béla Bartók",
+      "Krzysztof Penderecki",
+      "György Ligeti"
+    ],
+    "letterboxd_average_rating": 4.21,
+    "cover_image": "../imgs/the-shining/cover.jpg",
+    "hero_image": "../imgs/the-shining/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Shining%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Tusk",
+    "link": "https://letterboxd.com/film/tusk-2014/",
+    "director": [
+      "Kevin Smith"
+    ],
+    "top_actors": [
+      "Michael Parks",
+      "Justin Long",
+      "Genesis Rodriguez",
+      "Haley Joel Osment",
+      "Johnny Depp"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 102,
+    "composer": [
+      "Christopher Drake"
+    ],
+    "letterboxd_average_rating": 2.39,
+    "cover_image": "../imgs/tusk/cover.jpg",
+    "hero_image": "../imgs/tusk/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Tusk%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Signs",
+    "link": "https://letterboxd.com/film/signs/",
+    "director": [
+      "M. Night Shyamalan"
+    ],
+    "top_actors": [
+      "Mel Gibson",
+      "Joaquin Phoenix",
+      "Rory Culkin",
+      "Abigail Breslin",
+      "Cherry Jones"
+    ],
+    "language": [
+      "English",
+      "Portuguese"
+    ],
+    "length_minutes": 106,
+    "composer": [
+      "James Newton Howard"
+    ],
+    "letterboxd_average_rating": 3.53,
+    "cover_image": "../imgs/signs/cover.jpg",
+    "hero_image": "../imgs/signs/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Signs%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Delicatessen",
+    "link": "https://letterboxd.com/film/delicatessen/",
+    "director": [
+      "Jean-Pierre Jeunet",
+      "Marc Caro"
+    ],
+    "top_actors": [
+      "Dominique Pinon",
+      "Marie-Laure Dougnac",
+      "Jean-Claude Dreyfus",
+      "Karin Viard",
+      "Ticky Holgado"
+    ],
+    "language": [
+      "French"
+    ],
+    "length_minutes": 99,
+    "composer": [
+      "Carlos D'Alessio"
+    ],
+    "letterboxd_average_rating": 3.82,
+    "cover_image": "../imgs/delicatessen/cover.jpg",
+    "hero_image": "../imgs/delicatessen/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Delicatessen%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Usual Suspects",
+    "link": "https://letterboxd.com/film/the-usual-suspects/",
+    "director": [
+      "Bryan Singer"
+    ],
+    "top_actors": [
+      "Stephen Baldwin",
+      "Gabriel Byrne",
+      "Benicio del Toro",
+      "Kevin Pollak",
+      "Kevin Spacey"
+    ],
+    "language": [
+      "Spanish",
+      "English",
+      "French",
+      "Hungarian"
+    ],
+    "length_minutes": 106,
+    "composer": [
+      "John Ottman"
+    ],
+    "letterboxd_average_rating": 4.08,
+    "cover_image": "../imgs/the-usual-suspects/cover.jpg",
+    "hero_image": "../imgs/the-usual-suspects/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Usual%20Suspects%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Contact",
+    "link": "https://letterboxd.com/film/contact/",
+    "director": [
+      "Robert Zemeckis"
+    ],
+    "top_actors": [
+      "Jodie Foster",
+      "Matthew McConaughey",
+      "James Woods",
+      "John Hurt",
+      "Tom Skerritt"
+    ],
+    "language": [
+      "English",
+      "Russian",
+      "Spanish"
+    ],
+    "length_minutes": 150,
+    "composer": [
+      "Alan Silvestri"
+    ],
+    "letterboxd_average_rating": 3.83,
+    "cover_image": "../imgs/contact/cover.jpg",
+    "hero_image": "../imgs/contact/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Contact%20soundtrack%20first%20song"
+  },
+  {
+    "title": "In the Shadow of the Moon",
+    "link": "https://letterboxd.com/film/in-the-shadow-of-the-moon-2019/",
+    "director": [
+      "Jim Mickle"
+    ],
+    "top_actors": [
+      "Boyd Holbrook",
+      "Cleopatra Coleman",
+      "Michael C. Hall",
+      "Bokeem Woodbine",
+      "Sarah Dugdale"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 115,
+    "composer": [
+      "Jeff Grace"
+    ],
+    "letterboxd_average_rating": 2.76,
+    "cover_image": "../imgs/in-the-shadow-of-the-moon/cover.jpg",
+    "hero_image": "../imgs/in-the-shadow-of-the-moon/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=In%20the%20Shadow%20of%20the%20Moon%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Barbarian",
+    "link": "https://letterboxd.com/film/barbarian-2022/",
+    "director": [
+      "Zach Cregger"
+    ],
+    "top_actors": [
+      "Georgina Campbell",
+      "Justin Long",
+      "Bill Skarsgård",
+      "Richard Brake",
+      "Matthew Patrick Davis"
+    ],
+    "language": [
+      "English",
+      "Spanish"
+    ],
+    "length_minutes": 103,
+    "composer": [
+      "Anna Drubich"
+    ],
+    "letterboxd_average_rating": 3.43,
+    "cover_image": "../imgs/barbarian/cover.jpg",
+    "hero_image": "../imgs/barbarian/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Barbarian%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Pelican Brief",
+    "link": "https://letterboxd.com/film/the-pelican-brief/",
+    "director": [
+      "Alan J. Pakula"
+    ],
+    "top_actors": [
+      "Julia Roberts",
+      "Denzel Washington",
+      "Sam Shepard",
+      "John Heard",
+      "Tony Goldwyn"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 141,
+    "composer": [
+      "James Horner"
+    ],
+    "letterboxd_average_rating": 3.34,
+    "cover_image": "../imgs/the-pelican-brief/cover.jpg",
+    "hero_image": "../imgs/the-pelican-brief/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Pelican%20Brief%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Sunshine",
+    "link": "https://letterboxd.com/film/sunshine-2007/",
+    "director": [
+      "Danny Boyle"
+    ],
+    "top_actors": [
+      "Cillian Murphy",
+      "Rose Byrne",
+      "Chris Evans",
+      "Michelle Yeoh",
+      "Cliff Curtis"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 108,
+    "composer": [
+      "John Murphy"
+    ],
+    "letterboxd_average_rating": 3.73,
+    "cover_image": "../imgs/sunshine/cover.jpg",
+    "hero_image": "../imgs/sunshine/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Sunshine%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Oldboy",
+    "link": "https://letterboxd.com/film/oldboy/",
+    "director": [
+      "Park Chan-wook"
+    ],
+    "top_actors": [
+      "Choi Min-sik",
+      "Yoo Ji-tae",
+      "Kang Hye-jung",
+      "Kim Byeong-ok",
+      "Ji Dae-han"
+    ],
+    "language": [
+      "Korean"
+    ],
+    "length_minutes": 120,
+    "composer": [
+      "Choi Seung-hyun",
+      "Shim Hyun-jung",
+      "Lee Ji-soo"
+    ],
+    "letterboxd_average_rating": 4.36,
+    "cover_image": "../imgs/oldboy/cover.jpg",
+    "hero_image": "../imgs/oldboy/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Oldboy%20soundtrack%20first%20song"
+  },
+  {
+    "title": "Con Air",
+    "link": "https://letterboxd.com/film/con-air/",
+    "director": [
+      "Simon West"
+    ],
+    "top_actors": [
+      "Nicolas Cage",
+      "John Cusack",
+      "John Malkovich",
+      "Ving Rhames",
+      "Mykelti Williamson"
+    ],
+    "language": [
+      "English"
+    ],
+    "length_minutes": 116,
+    "composer": [
+      "Trevor Rabin",
+      "Mark Mancina"
+    ],
+    "letterboxd_average_rating": 3.47,
+    "cover_image": "../imgs/con-air/cover.jpg",
+    "hero_image": "../imgs/con-air/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=Con%20Air%20soundtrack%20first%20song"
+  },
+  {
+    "title": "The Thin Red Line",
+    "link": "https://letterboxd.com/film/the-thin-red-line/",
+    "director": [
+      "Terrence Malick"
+    ],
+    "top_actors": [
+      "Jim Caviezel",
+      "Nick Nolte",
+      "Sean Penn",
+      "Ben Chaplin",
+      "Elias Koteas"
+    ],
+    "language": [
+      "English",
+      "Greek",
+      "Japanese"
+    ],
+    "length_minutes": 171,
+    "composer": [
+      "Hans Zimmer"
+    ],
+    "letterboxd_average_rating": 4.09,
+    "cover_image": "../imgs/the-thin-red-line/cover.jpg",
+    "hero_image": "../imgs/the-thin-red-line/hero.jpg",
+    "first_soundtrack_song_youtube_search": "https://www.youtube.com/results?search_query=The%20Thin%20Red%20Line%20soundtrack%20first%20song"
+  }
+]
