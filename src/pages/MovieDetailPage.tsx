@@ -1,7 +1,30 @@
 import { assetUrl } from '../lib/util'
 import type { Movie } from '../types'
 
-export function MovieDetailPage({ movie }: { movie: Movie }) {
+type PersonRole = 'director' | 'actor'
+type MovieDetailPageProps = {
+  movie: Movie
+  personHref: (role: PersonRole, name: string) => string
+  personPictureUrl: (role: PersonRole, name: string) => string | null
+  personMovieCount: (role: PersonRole, name: string) => number
+  onNavigate: (event: MouseEvent, path: string) => void
+}
+
+export function MovieDetailPage({ movie, personHref, personPictureUrl, personMovieCount, onNavigate }: MovieDetailPageProps) {
+  const peopleLinks = (names: string[], role: PersonRole) => names.map((name, index) => {
+    const path = personHref(role, name)
+    const pictureUrl = personPictureUrl(role, name)
+    const movieCount = personMovieCount(role, name)
+    return (
+      <span class="movie-person" key={name}>
+        {index > 0 ? ', ' : ''}
+        {pictureUrl && <img src={pictureUrl} alt="" loading="lazy" />}
+        <a class="person-link" href={path} onClick={(event) => onNavigate(event, path)}>{name}</a>
+        <small class="person-inline-count">({movieCount})</small>
+      </span>
+    )
+  })
+
   return (
     <main class="detail-page">
       <h1>{movie.title}</h1>
@@ -14,7 +37,7 @@ export function MovieDetailPage({ movie }: { movie: Movie }) {
       <dl class="movie-facts">
         <div>
           <dt>DIRECTOR</dt>
-          <dd>{movie.director.join(', ')}</dd>
+          <dd>{peopleLinks(movie.director, 'director')}</dd>
         </div>
         <div>
           <dt>PICKER</dt>
@@ -26,7 +49,7 @@ export function MovieDetailPage({ movie }: { movie: Movie }) {
         </div>
         <div>
           <dt>CAST</dt>
-          <dd>{movie.top_actors.join(', ')}</dd>
+          <dd>{peopleLinks(movie.top_actors, 'actor')}</dd>
         </div>
         <div>
           <dt>LANGUAGE</dt>

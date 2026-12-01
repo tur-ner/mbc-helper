@@ -25,12 +25,18 @@ const prepareStaticRoutes = {
     const dist = resolve('dist')
     const index = resolve(dist, 'index.html')
     const movies = JSON.parse(await readFile(resolve('data/movies.json'), 'utf8')) as Array<{ title: string }>
+    const directors = JSON.parse(await readFile(resolve('data/directors.json'), 'utf8')) as Array<{ name: string }>
+    const actors = JSON.parse(await readFile(resolve('data/actors.json'), 'utf8')) as Array<{ name: string }>
 
     await cp(resolve('imgs'), resolve(dist, 'imgs'), { recursive: true })
 
     const routeDirectories = [
       resolve(dist, 'movies'),
+      resolve(dist, 'actors'),
+      resolve(dist, 'directors'),
       ...movies.map((movie) => resolve(dist, 'movie', slugify(movie.title))),
+      ...directors.map((person) => resolve(dist, 'director', slugify(person.name))),
+      ...actors.map((person) => resolve(dist, 'actor', slugify(person.name))),
     ]
     await Promise.all(routeDirectories.map(async (directory) => {
       await mkdir(directory, { recursive: true })

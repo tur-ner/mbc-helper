@@ -1,16 +1,21 @@
 import { useEffect, useState } from 'preact/hooks'
 import { SiteHeader } from './components/SiteHeader'
-import { movies, slugify } from './lib/util'
+import { actors, directors, movies, personMovieCounts, slugify } from './lib/util'
 import { HomePage } from './pages/HomePage'
 import { MovieDetailPage } from './pages/MovieDetailPage'
 import { MoviesPage } from './pages/MoviesPage'
+import { PersonPage } from './pages/PersonPage'
+import { PeopleIndexPage } from './pages/PeopleIndexPage'
 import type { Movie } from './types'
 import './app.css'
 
 type Route =
   | { type: 'home' }
   | { type: 'movies' }
+  | { type: 'actors' }
+  | { type: 'directors' }
   | { type: 'movie'; slug: string }
+  | { type: 'person'; role: 'director' | 'actor'; slug: string }
   | { type: 'not-found' }
 
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '')
@@ -28,9 +33,16 @@ function routeFromLocation(): Route {
 
   if (pathname === '/') return { type: 'home' }
   if (pathname === '/movies') return { type: 'movies' }
+  if (pathname === '/actors') return { type: 'actors' }
+  if (pathname === '/directors') return { type: 'directors' }
 
   const movieRoute = pathname.match(/^\/movie\/([^/]+)$/)
   if (movieRoute) return { type: 'movie', slug: decodeURIComponent(movieRoute[1]) }
+
+  const personRoute = pathname.match(/^\/(director|actor)\/([^/]+)$/)
+  if (personRoute) {
+    return { type: 'person', role: personRoute[1] as 'director' | 'actor', slug: decodeURIComponent(personRoute[2]) }
+  }
 
   return { type: 'not-found' }
 }
@@ -39,7 +51,14 @@ export function App() {
   const [route, setRoute] = useState<Route>(routeFromLocation)
   const homeHref = pageUrl('')
   const moviesHref = pageUrl('movies')
+  const actorsHref = pageUrl('actors')
+  const directorsHref = pageUrl('directors')
   const movieHref = (slug: string) => pageUrl(`movie/${slug}`)
+  const personHref = (role: 'director' | 'actor', name: string) => pageUrl(`${role}/${slugify(name)}`)
+  const personPictureUrl = (role: 'director' | 'actor', name: string) =>
+    (role === 'director' ? directors : actors).find((person) => person.name === name)?.profile_picture_url ?? null
+  const personMovieCount = (role: 'director' | 'actor', name: string) =>
+    personMovieCounts[role === 'director' ? 'directors' : 'actors'][name] ?? 0
 
   useEffect(() => {
     const onPopState = () => setRoute(routeFromLocation())
@@ -56,13 +75,24 @@ export function App() {
   }
 
   const header = (
-    <SiteHeader homeHref={homeHref} moviesHref={moviesHref} onNavigate={onNavigate} />
+    <SiteHeader
+      homeHref={homeHref}
+      moviesHref={moviesHref}
+      actorsHref={actorsHref}
+      directorsHref={directorsHref}
+      onNavigate={onNavigate}
+    />
   )
 
   if (route.type === 'home') {
     return (
       <>
-        <HomePage moviesHref={moviesHref} onNavigate={onNavigate} />
+        <HomePage
+          moviesHref={moviesHref}
+          actorsHref={actorsHref}
+          directorsHref={directorsHref}
+          onNavigate={onNavigate}
+        />
       </>
     )
   }
@@ -73,9 +103,28 @@ export function App() {
         movies={movies}
         homeHref={homeHref}
         moviesHref={moviesHref}
+        actorsHref={actorsHref}
+        directorsHref={directorsHref}
         movieHref={movieHref}
         onNavigate={onNavigate}
       />
+    )
+  }
+
+  if (route.type === 'actors' || route.type === 'directors') {
+    const isActorIndex = route.type === 'actors'
+    return (
+      <>
+        {header}
+        <PeopleIndexPage
+          title={isActorIndex ? 'Actors & Actresses' : 'Directors'}
+          role={isActorIndex ? 'actor' : 'director'}
+          people={isActorIndex ? actors : directors}
+          movieCounts={isActorIndex ? personMovieCounts.actors : personMovieCounts.directors}
+          personHref={personHref}
+          onNavigate={onNavigate}
+        />
+      </>
     )
   }
 
@@ -85,7 +134,38 @@ export function App() {
       return (
         <>
           {header}
-          <MovieDetailPage movie={movie} />
+          <MovieDetailPage
+            movie={movie}
+            personHref={personHref}
+            personPictureUrl={personPictureUrl}
+            personMovieCount={personMovieCount}
+            onNavigate={onNavigate}
+          />
+        </>
+      )
+    }
+  }
+
+  if (route.type === 'person') {
+    const people = route.role === 'director' ? directors : actors
+    const person = people.find((item) => slugify(item.name) === route.slug)
+    if (person) {
+      const personMovies = movies.filter((movie) =>
+        route.role === 'director'
+          ? movie.director.includes(person.name)
+          : movie.top_actors.includes(person.name),
+      )
+      return (
+        <>
+          {header}
+          <PersonPage
+            name={person.name}
+            profilePictureUrl={person.profile_picture_url}
+            movieCount={personMovies.length}
+            movies={personMovies}
+            movieHref={movieHref}
+            onNavigate={onNavigate}
+          />
         </>
       )
     }

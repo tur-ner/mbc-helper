@@ -7,11 +7,14 @@ type MoviesPageProps = {
   movies: Movie[]
   homeHref: string
   moviesHref: string
+  actorsHref: string
+  directorsHref: string
+  personMovieCounts: { actors: Record<string, number>; directors: Record<string, number> }
   movieHref: (slug: string) => string
   onNavigate: (event: MouseEvent, path: string) => void
 }
 
-export function MoviesPage({ movies, homeHref, moviesHref, movieHref, onNavigate }: MoviesPageProps) {
+export function MoviesPage({ movies, homeHref, moviesHref, actorsHref, directorsHref, personMovieCounts, movieHref, onNavigate }: MoviesPageProps) {
   const [directorFilter, setDirectorFilter] = useState('')
   const [actorFilter, setActorFilter] = useState('')
   const [pickerFilter, setPickerFilter] = useState('')
@@ -43,14 +46,23 @@ export function MoviesPage({ movies, homeHref, moviesHref, movieHref, onNavigate
 
   return (
     <>
-      <SiteHeader homeHref={homeHref} moviesHref={moviesHref} onNavigate={onNavigate} />
+      <SiteHeader
+        homeHref={homeHref}
+        moviesHref={moviesHref}
+        actorsHref={actorsHref}
+        directorsHref={directorsHref}
+        onNavigate={onNavigate}
+      />
       <main class="catalog-page">
       <section class="filters" aria-label="Filter movies">
         <label>
           DIRECTOR
           <select value={directorFilter} onChange={(event) => setDirectorFilter(event.currentTarget.value)}>
             <option value="">ALL DIRECTORS</option>
-            {directors.map((director) => <option key={director} value={director}>{director}</option>)}
+            {directors.map((director) => {
+              const count = personMovieCounts.directors[director] ?? 0
+              return <option key={director} value={director}>{director} ({count} {count === 1 ? 'movie' : 'movies'})</option>
+            })}
           </select>
         </label>
         <label>

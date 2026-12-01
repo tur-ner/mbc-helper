@@ -1,7 +1,16 @@
+import actorData from '../../data/actors.json'
+import directorData from '../../data/directors.json'
 import movieData from '../../data/movies.json'
-import type { Movie } from '../types'
+import personMovieCountData from '../../data/person_movie_counts.json'
+import type { Movie, Person } from '../types'
 
+export const actors = actorData as Person[]
+export const directors = directorData as Person[]
 export const movies = movieData as Movie[]
+export const personMovieCounts = personMovieCountData as {
+  actors: Record<string, number>
+  directors: Record<string, number>
+}
 
 export function slugify(title: string) {
   return title

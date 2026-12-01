@@ -48,6 +48,63 @@
   letter-spacing: -0.08em;
 }
 
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.people-index-page {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 18px;
+}
+
+.people-index-page h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 7vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.people-index-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.people-index-list li {
+  border-bottom: 1px solid #bbb;
+}
+
+.people-index-list a {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  color: #111;
+  text-decoration: none;
+}
+
+.people-index-list img {
+  width: 36px;
+  height: 48px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  filter: grayscale(1);
+  background: #ddd;
+}
+
+.people-index-list a:hover,
+.people-index-list a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .catalog-page,
 .detail-page,
 .not-found {
@@ -233,6 +290,90 @@
   margin-bottom: 20px;
 }
 
+.movie-person {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+}
+
+.movie-person img {
+  width: 24px;
+  height: 32px;
+  object-fit: cover;
+  filter: grayscale(1);
+  border: 1px solid #777;
+  background: #ddd;
+}
+
+.person-link {
+  color: #111;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+
+.person-link:hover,
+.person-link:focus-visible {
+  color: #666;
+}
+
+.person-page {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 18px;
+}
+
+.person-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.person-heading img {
+  width: 84px;
+  height: 126px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  filter: grayscale(1);
+  border: 2px solid #111;
+  background: #ddd;
+}
+
+.person-heading h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.person-movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 104px));
+  gap: 8px;
+  align-items: start;
+}
+
+.person-movies a {
+  display: block;
+  border: 2px solid #111;
+}
+
+.person-movies img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #bbb;
+}
+
+.person-movies a:hover,
+.person-movies a:focus-visible {
+  outline: 3px solid #777;
+  outline-offset: 2px;
+}
+
 .not-found {
   display: grid;
   min-height: calc(100vh - 70px);
@@ -253,7 +394,9 @@
 
 @media (max-width: 520px) {
   .catalog-page,
-  .detail-page {
+  .detail-page,
+  .person-page,
+  .people-index-page {
     padding: 10px;
   }
 

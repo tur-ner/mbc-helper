@@ -1,3 +1,9 @@
+export type Person = {
+  name: string
+  profile_picture_url: string | null
+  letterboxd_url: string | null
+}
+
 export type Movie = {
   title: string
   link: string
