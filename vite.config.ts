@@ -32,8 +32,6 @@ const prepareStaticRoutes = {
 
     const routeDirectories = [
       resolve(dist, 'movies'),
-      resolve(dist, 'actors'),
-      resolve(dist, 'directors'),
       ...movies.map((movie) => resolve(dist, 'movie', slugify(movie.title))),
       ...directors.map((person) => resolve(dist, 'director', slugify(person.name))),
       ...actors.map((person) => resolve(dist, 'actor', slugify(person.name))),

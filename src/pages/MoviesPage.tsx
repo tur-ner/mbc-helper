@@ -7,14 +7,12 @@ type MoviesPageProps = {
   movies: Movie[]
   homeHref: string
   moviesHref: string
-  actorsHref: string
-  directorsHref: string
   personMovieCounts: { actors: Record<string, number>; directors: Record<string, number> }
   movieHref: (slug: string) => string
   onNavigate: (event: MouseEvent, path: string) => void
 }
 
-export function MoviesPage({ movies, homeHref, moviesHref, actorsHref, directorsHref, personMovieCounts, movieHref, onNavigate }: MoviesPageProps) {
+export function MoviesPage({ movies, homeHref, moviesHref, personMovieCounts, movieHref, onNavigate }: MoviesPageProps) {
   const [directorFilter, setDirectorFilter] = useState('')
   const [actorFilter, setActorFilter] = useState('')
   const [pickerFilter, setPickerFilter] = useState('')
@@ -46,13 +44,7 @@ export function MoviesPage({ movies, homeHref, moviesHref, actorsHref, directors
 
   return (
     <>
-      <SiteHeader
-        homeHref={homeHref}
-        moviesHref={moviesHref}
-        actorsHref={actorsHref}
-        directorsHref={directorsHref}
-        onNavigate={onNavigate}
-      />
+      <SiteHeader homeHref={homeHref} moviesHref={moviesHref} onNavigate={onNavigate} />
       <main class="catalog-page">
       <section class="filters" aria-label="Filter movies">
         <label>

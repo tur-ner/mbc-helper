@@ -5,15 +5,12 @@ import { HomePage } from './pages/HomePage'
 import { MovieDetailPage } from './pages/MovieDetailPage'
 import { MoviesPage } from './pages/MoviesPage'
 import { PersonPage } from './pages/PersonPage'
-import { PeopleIndexPage } from './pages/PeopleIndexPage'
 import type { Movie } from './types'
 import './app.css'
 
 type Route =
   | { type: 'home' }
   | { type: 'movies' }
-  | { type: 'actors' }
-  | { type: 'directors' }
   | { type: 'movie'; slug: string }
   | { type: 'person'; role: 'director' | 'actor'; slug: string }
   | { type: 'not-found' }
@@ -33,8 +30,6 @@ function routeFromLocation(): Route {
 
   if (pathname === '/') return { type: 'home' }
   if (pathname === '/movies') return { type: 'movies' }
-  if (pathname === '/actors') return { type: 'actors' }
-  if (pathname === '/directors') return { type: 'directors' }
 
   const movieRoute = pathname.match(/^\/movie\/([^/]+)$/)
   if (movieRoute) return { type: 'movie', slug: decodeURIComponent(movieRoute[1]) }
@@ -51,8 +46,6 @@ export function App() {
   const [route, setRoute] = useState<Route>(routeFromLocation)
   const homeHref = pageUrl('')
   const moviesHref = pageUrl('movies')
-  const actorsHref = pageUrl('actors')
-  const directorsHref = pageUrl('directors')
   const movieHref = (slug: string) => pageUrl(`movie/${slug}`)
   const personHref = (role: 'director' | 'actor', name: string) => pageUrl(`${role}/${slugify(name)}`)
   const personPictureUrl = (role: 'director' | 'actor', name: string) =>
@@ -75,24 +68,13 @@ export function App() {
   }
 
   const header = (
-    <SiteHeader
-      homeHref={homeHref}
-      moviesHref={moviesHref}
-      actorsHref={actorsHref}
-      directorsHref={directorsHref}
-      onNavigate={onNavigate}
-    />
+    <SiteHeader homeHref={homeHref} moviesHref={moviesHref} onNavigate={onNavigate} />
   )
 
   if (route.type === 'home') {
     return (
       <>
-        <HomePage
-          moviesHref={moviesHref}
-          actorsHref={actorsHref}
-          directorsHref={directorsHref}
-          onNavigate={onNavigate}
-        />
+        <HomePage moviesHref={moviesHref} onNavigate={onNavigate} />
       </>
     )
   }
@@ -103,29 +85,10 @@ export function App() {
         movies={movies}
         homeHref={homeHref}
         moviesHref={moviesHref}
-        actorsHref={actorsHref}
-        directorsHref={directorsHref}
         personMovieCounts={personMovieCounts}
         movieHref={movieHref}
         onNavigate={onNavigate}
       />
-    )
-  }
-
-  if (route.type === 'actors' || route.type === 'directors') {
-    const isActorIndex = route.type === 'actors'
-    return (
-      <>
-        {header}
-        <PeopleIndexPage
-          title={isActorIndex ? 'Actors & Actresses' : 'Directors'}
-          role={isActorIndex ? 'actor' : 'director'}
-          people={isActorIndex ? actors : directors}
-          movieCounts={isActorIndex ? personMovieCounts.actors : personMovieCounts.directors}
-          personHref={personHref}
-          onNavigate={onNavigate}
-        />
-      </>
     )
   }
 
