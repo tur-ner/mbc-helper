@@ -105,6 +105,21 @@
   text-underline-offset: 3px;
 }
 
+.person-movie-count,
+.person-inline-count,
+.person-detail-count {
+  color: #666;
+  font-size: 0.82rem;
+}
+
+.person-detail-count {
+  margin: 6px 0 0;
+}
+
+.person-inline-count {
+  white-space: nowrap;
+}
+
 .catalog-page,
 .detail-page,
 .not-found {

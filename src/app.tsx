@@ -105,6 +105,7 @@ export function App() {
         moviesHref={moviesHref}
         actorsHref={actorsHref}
         directorsHref={directorsHref}
+        personMovieCounts={personMovieCounts}
         movieHref={movieHref}
         onNavigate={onNavigate}
       />

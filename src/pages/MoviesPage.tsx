@@ -69,7 +69,10 @@ export function MoviesPage({ movies, homeHref, moviesHref, actorsHref, directors
           ACTOR / ACTRESS
           <select value={actorFilter} onChange={(event) => setActorFilter(event.currentTarget.value)}>
             <option value="">ALL ACTORS</option>
-            {actors.map((actor) => <option key={actor} value={actor}>{actor}</option>)}
+            {actors.map((actor) => {
+              const count = personMovieCounts.actors[actor] ?? 0
+              return <option key={actor} value={actor}>{actor} ({count} {count === 1 ? 'movie' : 'movies'})</option>
+            })}
           </select>
         </label>
         <label>
