@@ -73,6 +73,13 @@
   letter-spacing: -0.08em;
 }
 
+.home-calendar-link {
+  padding: 5px 8px;
+  font-size: 0.72rem;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
 .home-countdown {
   margin: 0;
   font-variant-numeric: tabular-nums;

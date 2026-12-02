@@ -1,5 +1,21 @@
 import { useEffect, useState } from 'preact/hooks'
 
+const calendarEvent = [
+  'BEGIN:VCALENDAR',
+  'VERSION:2.0',
+  'PRODID:-//Movie Club//Calendar Event//EN',
+  'BEGIN:VEVENT',
+  'UID:movie-club-20261212@mbc-helper',
+  'DTSTAMP:20261201T000000Z',
+  'DTSTART:20261212T160000',
+  'DTEND:20261212T200000',
+  'SUMMARY:Movie 📕 Club',
+  "LOCATION:Turner's Apartment",
+  'END:VEVENT',
+  'END:VCALENDAR',
+].join('\r\n')
+const calendarHref = `data:text/calendar;charset=utf-8,${encodeURIComponent(calendarEvent)}`
+
 const heroGifs = [
   'https://media1.tenor.com/m/gRWbXNxdVR4AAAAd/eleanor-arroway-jodie-foster.gif',
   'https://media1.tenor.com/m/KGD265Y9xDEAAAAd/portrait-of-a-lady-on-fire-bonfire.gif',
@@ -47,6 +63,8 @@ export function HomePage({ moviesHref, voteHref, onNavigate }: HomePageProps) {
         Location: Turner's Apartment
         <br />
         Date: Dec 12th, 2026 @ 4:00pm - 8:00pm
+        <br />
+        <a class="home-link home-calendar-link" href={calendarHref} download="movie-club.ics">Add to calendar</a>
       </p>
       <p class="home-countdown">
         <b>Countdown:</b>{' '}
