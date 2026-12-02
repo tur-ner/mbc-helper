@@ -30,6 +30,31 @@ const heroGifs = [
   'https://media1.tenor.com/m/28A047uPaxAAAAAC/barry-lyndon-smoke.gif',
   'https://media1.tenor.com/m/jn-oCDaEUdEAAAAd/arnold-schwarzenegger.gif',
   'https://media1.tenor.com/m/VseP7QfWeiEAAAAC/%D1%81%D1%82%D0%B0%D0%BB%D0%BA%D0%B5%D1%80-stalker.gif',
+  'https://media1.tenor.com/m/BnrJJxxhDrgAAAAd/charles-bronson-harmonica.gif',
+  'https://media1.tenor.com/m/MiGGlLyHl-IAAAAd/hard-boiled-john-woo.gif',
+  'https://media1.tenor.com/m/xaF_GGZlx2YAAAAd/flying-cow-twister.gif',
+  'https://media1.tenor.com/m/D0_UIVx7af0AAAAd/one-cut-of-the-dead-zombie.gif',
+  'https://media1.tenor.com/m/EZAnN3kLWPcAAAAd/battlefield-earth-kelly-preston.gif',
+  'https://media1.tenor.com/m/gCIIBgfovzwAAAAd/misery-paul.gif',
+  'https://media1.tenor.com/m/Sx4WyBbSCncAAAAd/samurai-harakiri.gif',
+  'https://media1.tenor.com/m/90TmAOhHKAcAAAAd/cagliostro-castle-of-cagliostro.gif',
+  'https://media1.tenor.com/m/3ERUcBIbDI0AAAAd/what-wow.gif',
+  'https://media1.tenor.com/m/eEF0-hEPD4AAAAAd/cure-unique-comedy.gif',
+  'https://media1.tenor.com/m/P7sKDoMN-rgAAAAd/a-scanner-darkly-drama.gif',
+  'https://media1.tenor.com/m/UImQ784zxgkAAAAC/gaspar-gaspar-no%C3%A9.gif',
+  'https://media1.tenor.com/m/k_ATTRVbUaAAAAAd/barton-fink-dance.gif',
+  'https://media1.tenor.com/m/ci2b3Gyl0YMAAAAC/tom-cruise-magnolia-v.gif',
+  'https://media1.tenor.com/m/WXGUY3r5-F0AAAAC/hog-boiling-time.gif',
+  'https://media1.tenor.com/m/s-uBYCiLcDIAAAAC/lost-highway-mystery-man.gif',
+  'https://media1.tenor.com/m/Em62hoMkQOMAAAAd/the-shining-twins.gif',
+  'https://media1.tenor.com/m/0Eqi_yNhdvYAAAAC/tenor.gif',
+  'https://media1.tenor.com/m/58Itk_eab4cAAAAC/tusk-kevin-smith.gif',
+  'https://media1.tenor.com/m/LkXq30ehNC8AAAAC/delicatessen-jean-pierre-jeunet.gif',
+  'https://media1.tenor.com/m/cYtFyHm2TXoAAAAd/usual-suspects-lineup.gif',
+  'https://media1.tenor.com/m/MTGiVk7eL9gAAAAC/nicholas-cage-fabulous.gif',
+  'https://media1.tenor.com/m/So6ijODaeF4AAAAC/old-boy-crazy.gif',
+  'https://media1.tenor.com/m/NOlH-2fGzeMAAAAC/sunshine-danny-boyle.gif',
+  'https://media1.tenor.com/m/B8i7pYqJRmQAAAAC/fateful-findings-goodbye.gif'
 ]
 
 type HomePageProps = {
@@ -39,7 +64,8 @@ type HomePageProps = {
 }
 
 export function HomePage({ moviesHref, voteHref, onNavigate }: HomePageProps) {
-  const [heroGif] = useState(() => heroGifs[Math.floor(Math.random() * heroGifs.length)])
+  const [heroGifIndex, setHeroGifIndex] = useState(() => Math.floor(Math.random() * heroGifs.length))
+  const heroGif = heroGifs[heroGifIndex]
   const [now, setNow] = useState(Date.now)
   const eventTime = new Date(2026, 11, 12, 16, 0, 0).getTime()
   const remaining = Math.max(0, eventTime - now)
@@ -55,7 +81,14 @@ export function HomePage({ moviesHref, voteHref, onNavigate }: HomePageProps) {
 
   return (
     <main class="home-page">
-      <img class="home-hero" src={heroGif} alt="Randomly selected Movie Club film GIF" />
+      <button
+        class="home-hero-button"
+        type="button"
+        aria-label="Show the next movie GIF"
+        onClick={() => setHeroGifIndex((index) => (index + 1) % heroGifs.length)}
+      >
+        <img class="home-hero" src={heroGif} alt="Randomly selected Movie Club film GIF" />
+      </button>
       <h1>Movie 📕 Club</h1>
       <p>
         <b>Info</b>

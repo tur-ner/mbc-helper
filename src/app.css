@@ -56,6 +56,20 @@
   padding: 18px;
 }
 
+.home-hero-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.home-hero-button:focus-visible {
+  outline: 4px solid #777;
+  outline-offset: 3px;
+}
+
 .home-hero {
   display: block;
   width: 100%;
