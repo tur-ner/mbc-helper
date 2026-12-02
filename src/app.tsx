@@ -5,12 +5,14 @@ import { HomePage } from './pages/HomePage'
 import { MovieDetailPage } from './pages/MovieDetailPage'
 import { MoviesPage } from './pages/MoviesPage'
 import { PersonPage } from './pages/PersonPage'
+import { VotePage } from './pages/VotePage'
 import type { Movie } from './types'
 import './app.css'
 
 type Route =
   | { type: 'home' }
   | { type: 'movies' }
+  | { type: 'vote' }
   | { type: 'movie'; slug: string }
   | { type: 'person'; role: 'director' | 'actor'; slug: string }
   | { type: 'not-found' }
@@ -30,6 +32,7 @@ function routeFromLocation(): Route {
 
   if (pathname === '/') return { type: 'home' }
   if (pathname === '/movies') return { type: 'movies' }
+  if (pathname === '/vote') return { type: 'vote' }
 
   const movieRoute = pathname.match(/^\/movie\/([^/]+)$/)
   if (movieRoute) return { type: 'movie', slug: decodeURIComponent(movieRoute[1]) }
@@ -46,6 +49,7 @@ export function App() {
   const [route, setRoute] = useState<Route>(routeFromLocation)
   const homeHref = pageUrl('')
   const moviesHref = pageUrl('movies')
+  const voteHref = pageUrl('vote')
   const movieHref = (slug: string) => pageUrl(`movie/${slug}`)
   const personHref = (role: 'director' | 'actor', name: string) => pageUrl(`${role}/${slugify(name)}`)
   const personPictureUrl = (role: 'director' | 'actor', name: string) =>
@@ -68,13 +72,13 @@ export function App() {
   }
 
   const header = (
-    <SiteHeader homeHref={homeHref} moviesHref={moviesHref} onNavigate={onNavigate} />
+    <SiteHeader homeHref={homeHref} moviesHref={moviesHref} voteHref={voteHref} onNavigate={onNavigate} />
   )
 
   if (route.type === 'home') {
     return (
       <>
-        <HomePage moviesHref={moviesHref} onNavigate={onNavigate} />
+        <HomePage moviesHref={moviesHref} voteHref={voteHref} onNavigate={onNavigate} />
       </>
     )
   }
@@ -85,10 +89,20 @@ export function App() {
         movies={movies}
         homeHref={homeHref}
         moviesHref={moviesHref}
+        voteHref={voteHref}
         personMovieCounts={personMovieCounts}
         movieHref={movieHref}
         onNavigate={onNavigate}
       />
+    )
+  }
+
+  if (route.type === 'vote') {
+    return (
+      <>
+        {header}
+        <VotePage formUrl="https://tally.so/r/EqWjer?transparentBackground=1" />
+      </>
     )
   }
 
