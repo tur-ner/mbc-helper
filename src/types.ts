@@ -9,6 +9,8 @@ export type Movie = {
   link: string
   director: string[]
   top_actors: string[]
+  actors: string[]
+  is_foreign_language: boolean
   language: string[]
   length_minutes: number | null
   composer: string[] | null

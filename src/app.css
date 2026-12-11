@@ -304,6 +304,25 @@
   margin-bottom: 20px;
 }
 
+.cast-toggle {
+  display: block;
+  margin-top: 8px;
+  padding: 5px 8px;
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.cast-toggle:hover,
+.cast-toggle:focus-visible {
+  background: #111;
+  color: #fff;
+}
+
 .movie-person {
   display: inline-flex;
   align-items: center;
@@ -345,14 +364,32 @@
   margin-bottom: 16px;
 }
 
-.person-heading img {
-  width: 84px;
-  height: 126px;
+.person-heading img,
+.person-photo-placeholder {
+  width: 120px;
+  height: 160px;
   flex: 0 0 auto;
-  object-fit: cover;
-  filter: grayscale(1);
   border: 2px solid #111;
   background: #ddd;
+}
+
+.person-heading img {
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.person-photo-placeholder {
+  display: grid;
+  place-items: center;
+  color: #555;
+  font-size: 0.7rem;
+  font-weight: 900;
+}
+
+.person-photo-credit {
+  color: #555;
+  font-size: 0.7rem;
+  font-weight: 700;
 }
 
 .person-heading h1 {

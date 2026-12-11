@@ -1,3 +1,4 @@
+import { useState } from 'preact/hooks'
 import { assetUrl } from '../lib/util'
 import type { Movie } from '../types'
 
@@ -11,6 +12,7 @@ type MovieDetailPageProps = {
 }
 
 export function MovieDetailPage({ movie, personHref, personPictureUrl, personMovieCount, onNavigate }: MovieDetailPageProps) {
+  const [showFullCast, setShowFullCast] = useState(false)
   const peopleLinks = (names: string[], role: PersonRole) => names.map((name, index) => {
     const path = personHref(role, name)
     const pictureUrl = personPictureUrl(role, name)
@@ -49,7 +51,19 @@ export function MovieDetailPage({ movie, personHref, personPictureUrl, personMov
         </div>
         <div>
           <dt>CAST</dt>
-          <dd>{peopleLinks(movie.top_actors, 'actor')}</dd>
+          <dd>
+            {peopleLinks(showFullCast ? movie.actors : movie.actors.slice(0, 5), 'actor')}
+            {movie.actors.length > 5 && (
+              <button
+                type="button"
+                class="cast-toggle"
+                aria-expanded={showFullCast}
+                onClick={() => setShowFullCast(!showFullCast)}
+              >
+                {showFullCast ? 'SHOW LESS' : `SHOW ALL ${movie.actors.length} CAST MEMBERS`}
+              </button>
+            )}
+          </dd>
         </div>
         <div>
           <dt>LANGUAGE</dt>

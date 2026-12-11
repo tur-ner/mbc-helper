@@ -23,8 +23,10 @@ export function MoviesPage({ movies, homeHref, moviesHref, voteHref, personMovie
     [movies],
   )
   const actors = useMemo(
-    () => [...new Set(movies.flatMap((movie) => movie.top_actors))].sort((a, b) => a.localeCompare(b)),
-    [movies],
+    () => [...new Set(movies.flatMap((movie) => movie.actors))].sort(
+      (a, b) => (personMovieCounts.actors[b] ?? 0) - (personMovieCounts.actors[a] ?? 0) || a.localeCompare(b),
+    ),
+    [movies, personMovieCounts],
   )
   const pickers = useMemo(
     () => [...new Set(movies.map((movie) => movie.picker))].sort((a, b) => a.localeCompare(b)),
@@ -33,7 +35,7 @@ export function MoviesPage({ movies, homeHref, moviesHref, voteHref, personMovie
   const visibleMovies = movies.filter(
     (movie) =>
       (!directorFilter || movie.director.includes(directorFilter)) &&
-      (!actorFilter || movie.top_actors.includes(actorFilter)) &&
+      (!actorFilter || movie.actors.includes(actorFilter)) &&
       (!pickerFilter || movie.picker === pickerFilter),
   )
 
@@ -64,7 +66,7 @@ export function MoviesPage({ movies, homeHref, moviesHref, voteHref, personMovie
             <option value="">ALL ACTORS</option>
             {actors.map((actor) => {
               const count = personMovieCounts.actors[actor] ?? 0
-              return <option key={actor} value={actor}>{actor} ({count} {count === 1 ? 'movie' : 'movies'})</option>
+              return <option key={actor} value={actor}>{actor} ({count})</option>
             })}
           </select>
         </label>

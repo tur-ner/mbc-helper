@@ -113,6 +113,7 @@ export function App() {
         <>
           {header}
           <MovieDetailPage
+            key={movie.title}
             movie={movie}
             personHref={personHref}
             personPictureUrl={personPictureUrl}
@@ -131,12 +132,13 @@ export function App() {
       const personMovies = movies.filter((movie) =>
         route.role === 'director'
           ? movie.director.includes(person.name)
-          : movie.top_actors.includes(person.name),
+          : movie.actors.includes(person.name),
       )
       return (
         <>
           {header}
           <PersonPage
+            key={`${route.role}:${person.name}`}
             name={person.name}
             profilePictureUrl={person.profile_picture_url}
             movieCount={personMovies.length}
